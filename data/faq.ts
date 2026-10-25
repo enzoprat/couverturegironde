@@ -177,7 +177,7 @@ export const FAQ_ZINGUERIE: FAQItem[] = [
   },
 ];
 
-/** FAQ Couverture (générale, utilisée par /couvreur-bordeaux + /couvreur-gironde). */
+/** FAQ Couverture (générale, utilisée par /couvreur-bordeaux). */
 export const FAQ_COUVERTURE: FAQItem[] = [
   {
     question: 'Quelle est la différence entre un couvreur et un zingueur ?',

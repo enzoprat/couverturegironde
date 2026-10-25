@@ -11,6 +11,8 @@ export const metadata: Metadata = buildMetadata({
   title: PAGE.seoTitle,
   description: PAGE.seoDescription,
   path: PAGE.path,
+  // Sortir du sitemap ne suffit pas : sans noindex, la page reste indexable.
+  noindex: PAGE.indexable === false,
 });
 
 export default function Page() {

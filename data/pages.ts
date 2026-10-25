@@ -54,23 +54,6 @@ const STATIC_PAGES: PageEntry[] = [
     footerSection: 'services',
   },
   {
-    slug: 'couvreur-gironde',
-    path: '/couvreur-gironde',
-    type: 'service',
-    service: 'couverture',
-    title: 'Couvreur Gironde',
-    seoTitle:
-      'Couvreur Gironde (33) ★ 5/5 · 20 ans ★ Devis 24h',
-    seoDescription:
-      "★ Couvreur Gironde depuis 2005 · Bordeaux Métropole, Médoc, Bassin, Libournais · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
-    indexable: true,
-    visibleInFooter: true,
-    footerSection: 'services',
-    sitemapPriority: 0.9,
-  },
-
-  // ============ SILO PRIORITAIRE (démoussage / nettoyage / hydrofuge) ============
-  {
     slug: 'nettoyage-toiture-bordeaux',
     path: '/nettoyage-toiture-bordeaux',
     type: 'service',
@@ -209,7 +192,6 @@ const STATIC_PAGES: PageEntry[] = [
       'reparation-toiture-bordeaux',
       'charpente-bordeaux',
       'zinguerie-bordeaux',
-      'couvreur-gironde',
     ],
     visibleInNav: true,
     navCategory: 'urgence',
@@ -359,7 +341,6 @@ const STATIC_PAGES: PageEntry[] = [
       'toiture-neuve-bordeaux',
       'charpente-bordeaux',
       'reparation-toiture-bordeaux',
-      'couvreur-gironde',
       'tarifs',
     ],
     indexable: true,
@@ -378,7 +359,6 @@ const STATIC_PAGES: PageEntry[] = [
       'nettoyage-toiture-bordeaux',
       'traitement-toiture-bordeaux',
       'guides/prix-demoussage-toiture-bordeaux',
-      'couvreur-gironde',
     ],
     indexable: true,
     sitemapPriority: 0.7,
@@ -477,7 +457,12 @@ const STATIC_PAGES: PageEntry[] = [
       "★ Couvreur Gradignan depuis 2005 · Pavillons boisés · Démoussage + hydrofuge indispensable · Liroy artisan direct · 5/5 (57 avis) · Devis 24h.",
     visibleInFooter: true,
     footerSection: 'villes',
-    indexable: true,
+    // Googlebot a découvert cette page et a REFUSÉ de la crawler :
+    // « URL is unknown » / « Discovered – currently not indexed »,
+    // aucun lastCrawlTime, 0 impression en 90 jours (audits 04/10 → 25/10).
+    // On la sort du sitemap et on la passe en noindex : elle ne peut rien
+    // apporter et elle dégrade la qualité perçue du sitemap.
+    indexable: false,
   },
   {
     slug: 'couvreur-eysines',
@@ -621,7 +606,12 @@ const STATIC_PAGES: PageEntry[] = [
     ],
     visibleInFooter: true,
     footerSection: 'villes',
-    indexable: true,
+    // Googlebot a découvert cette page et a REFUSÉ de la crawler :
+    // « URL is unknown » / « Discovered – currently not indexed »,
+    // aucun lastCrawlTime, 0 impression en 90 jours (audits 04/10 → 25/10).
+    // On la sort du sitemap et on la passe en noindex : elle ne peut rien
+    // apporter et elle dégrade la qualité perçue du sitemap.
+    indexable: false,
   },
   {
     slug: 'couvreur-bordeaux-chartrons',
@@ -640,7 +630,12 @@ const STATIC_PAGES: PageEntry[] = [
     ],
     visibleInFooter: true,
     footerSection: 'villes',
-    indexable: true,
+    // Googlebot a découvert cette page et a REFUSÉ de la crawler :
+    // « URL is unknown » / « Discovered – currently not indexed »,
+    // aucun lastCrawlTime, 0 impression en 90 jours (audits 04/10 → 25/10).
+    // On la sort du sitemap et on la passe en noindex : elle ne peut rien
+    // apporter et elle dégrade la qualité perçue du sitemap.
+    indexable: false,
   },
   {
     slug: 'couvreur-bordeaux-rive-droite',
@@ -678,7 +673,12 @@ const STATIC_PAGES: PageEntry[] = [
     ],
     visibleInFooter: true,
     footerSection: 'villes',
-    indexable: true,
+    // Googlebot a découvert cette page et a REFUSÉ de la crawler :
+    // « URL is unknown » / « Discovered – currently not indexed »,
+    // aucun lastCrawlTime, 0 impression en 90 jours (audits 04/10 → 25/10).
+    // On la sort du sitemap et on la passe en noindex : elle ne peut rien
+    // apporter et elle dégrade la qualité perçue du sitemap.
+    indexable: false,
   },
   {
     slug: 'nettoyage-toiture-pessac',

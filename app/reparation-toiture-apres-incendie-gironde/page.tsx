@@ -120,7 +120,7 @@ export default function Page() {
                 reconstruction complète de toiture après destruction. Nous
                 couvrons aussi bien la métropole que la{' '}
                 <Link
-                  href="/couvreur-gironde"
+                  href="/"
                   className="text-[var(--color-terre)] underline underline-offset-2 hover:no-underline"
                 >
                   Gironde hors métropole

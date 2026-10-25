@@ -57,7 +57,9 @@ export const LEGAL: {
 } = {
   operatorName: 'Liroy Delsuc',
   legalForm: 'entrepreneur individuel',
-  siren: null,
+  // Vérifié au registre (societe.com, 2026-10-25) : SIREN 850 503 509,
+  // SIRET siège 850 503 509 00018, créé le 3 mai 2019, actif.
+  siren: '850503509',
 };
 
 /**

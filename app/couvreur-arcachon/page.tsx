@@ -68,7 +68,7 @@ export default function Page() {
               sur la commune et le pourtour du Bassin comme sur l'ensemble
               de la{' '}
               <Link
-                href="/couvreur-gironde"
+                href="/"
                 className="text-[var(--color-terre)] underline underline-offset-2 hover:no-underline"
               >
                 Gironde hors métropole

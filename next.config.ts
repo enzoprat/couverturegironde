@@ -86,6 +86,16 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // Migration depuis l'ancien site Webflow — préservation du SEO
+      // /couvreur-gironde → home (audit 2026-10-25).
+      // 0 clic en 6 mois pour 2 333 impressions, position dégradée de 10,6
+      // (juin) à 38,0 (octobre). Elle cannibalisait la home sur « couvreur
+      // gironde » (home p10,9 contre page p44,6, 2 351 imp sur 90 j).
+      // La home gagne le terme : on consolide vers elle.
+      {
+        source: '/couvreur-gironde',
+        destination: '/',
+        permanent: true,
+      },
       // Fusion du doublon démoussage → nettoyage (audit GSC 2026-09-05).
       // Sur « démoussage toiture bordeaux » (472 imp/90j), /nettoyage était
       // en position 12,8 et /demoussage en 28,9 : Google avait déjà tranché.
@@ -130,7 +140,7 @@ const nextConfig: NextConfig = {
       // Requêtes GSC sans page : on capte le trafic vers la bonne destination
       {
         source: '/couvreur-33',
-        destination: '/couvreur-gironde',
+        destination: '/',
         permanent: true,
       },
       {
@@ -176,7 +186,7 @@ const nextConfig: NextConfig = {
       // Long-tail captures (audit AI Citability, juin 2026)
       {
         source: '/artisan-couvreur-zingueur-33',
-        destination: '/couvreur-gironde',
+        destination: '/',
         permanent: true,
       },
       {
@@ -186,7 +196,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/artisan-couvreur-gironde',
-        destination: '/couvreur-gironde',
+        destination: '/',
         permanent: true,
       },
       {
@@ -196,7 +206,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/couvreur-zingueur-33',
-        destination: '/couvreur-gironde',
+        destination: '/',
         permanent: true,
       },
       // Sprint 2 communes : variante "le bouscat" (avec article) → bouscat (slug court)
@@ -219,7 +229,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/nos-services-en-gironde',
-        destination: '/couvreur-gironde',
+        destination: '/',
         permanent: true,
       },
       // Peinture/façade : service abandonné, aucune page équivalente → home.

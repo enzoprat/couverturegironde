@@ -103,7 +103,7 @@ export default function Page() {
               Au-delà de Bordeaux Métropole, nous intervenons sur chantier dans
               toute la{' '}
               <Link
-                href="/couvreur-gironde"
+                href="/"
                 className="text-[var(--color-terre)] underline underline-offset-2 hover:no-underline"
               >
                 Gironde hors métropole

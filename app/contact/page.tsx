@@ -56,15 +56,19 @@ export default function Page() {
         <Container>
           <div className="max-w-3xl">
             <Eyebrow className="mb-3">Contact · Mérignac · Bordeaux Métropole</Eyebrow>
+            {/* Dé-optimisation (audit 2026-10-25) : cette page de contact
+                rankait sur « couvreur gironde » en position 56 pour 324
+                impressions et 0 clic sur 90 j. Le H1 ne porte plus de
+                requête service — il décrit la page. */}
             <h1 className="mb-5">
-              Joindre Couverture Gironde —{' '}
-              <span className="text-[var(--color-terre-600)]">artisan couvreur à Mérignac</span>
+              Nous{' '}
+              <span className="text-[var(--color-terre-600)]">contacter</span>
             </h1>
             <p className="text-lead">
-              Atelier au 65 rue de Malbos à Mérignac depuis 2005. Vous pouvez
-              nous appeler 7j/7 de 6h à 22h, nous envoyer un email, ou
-              demander un devis détaillé via le formulaire en ligne. Réponse
-              sous 24h ouvrées, garantie.
+              Atelier au 65 rue de Malbos à Mérignac. Vous pouvez nous appeler
+              7j/7 de 6h à 22h, nous envoyer un email, ou demander un devis
+              détaillé via le formulaire en ligne. Réponse sous 24h ouvrées,
+              garantie.
             </p>
           </div>
         </Container>

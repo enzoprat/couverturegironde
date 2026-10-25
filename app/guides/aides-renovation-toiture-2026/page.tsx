@@ -425,7 +425,7 @@ export default function Page() {
                     réfection de couverture
                   </Link>
                   . Nous intervenons sur l'ensemble de{' '}
-                  <Link href="/couvreur-gironde">la Gironde</Link> et nos
+                  <Link href="/">la Gironde</Link> et nos
                   ordres de grandeur sont publiés sur la page{' '}
                   <Link href="/tarifs">tarifs</Link>.
                 </p>
