@@ -1,66 +1,49 @@
-query,imp,clics,part_dominante,severite,pages
-couvreur gironde,2103,0,0.41,SURVEILLER,/ (865i/p15.5) | /couvreur-gironde (510i/p44.3) | /demande-devis (389i/p23.3)
-couvreur bordeaux,1942,3,0.65,SURVEILLER,/ (1256i/p29.9) | /couvreur-bordeaux (669i/p37.4)
-couvreur mérignac,770,1,0.6,SURVEILLER,/ (462i/p21.2) | /couvreur-merignac (288i/p31.3)
-nettoyage toiture bordeaux,662,1,0.81,BENIGNE,/nettoyage-toiture-bordeaux (533i/p15.2) | /tarifs (68i/p30.9)
-nettoyage de toiture bordeaux,548,0,0.43,SURVEILLER,/nettoyage-toiture-bordeaux (235i/p23.2) | /tarifs (207i/p24.1) | /demoussage-toiture-bordeaux (62i/p53.3)
-couverture gironde,457,16,0.37,SURVEILLER,/ (171i/p2.5) | /couvreur-gironde (123i/p12.9) | /contact (82i/p17.9)
-entretien toiture bordeaux,410,0,0.66,SURVEILLER,/nettoyage-toiture-bordeaux (269i/p26.2) | / (77i/p53.1) | /tarifs (57i/p18.5)
-démoussage toiture bordeaux,370,0,0.47,SURVEILLER,/nettoyage-toiture-bordeaux (174i/p16.1) | /demoussage-toiture-bordeaux (125i/p39.9) | /traitement-toiture-bordeaux (38i/p28.0)
-pose couverture gironde,338,0,0.3,SURVEILLER,/ (100i/p2.0) | /demande-devis (82i/p14.4) | /couvreur-gironde (77i/p47.2)
-service couverture gironde,321,0,0.3,SURVEILLER,/ (97i/p2.0) | /demande-devis (82i/p22.3) | /couvreur-gironde (72i/p58.9)
-nettoyage toiture gironde,314,0,0.64,SURVEILLER,/nettoyage-toiture-bordeaux (200i/p13.4) | / (108i/p38.8)
-réparation fissure maison talence,295,0,0.72,SURVEILLER,/couvreur-talence (213i/p25.9) | /reparation-toiture-talence (82i/p41.0)
-couvreur merignac,280,2,0.74,SURVEILLER,/ (206i/p9.2) | /couvreur-merignac (70i/p18.3)
-entreprise traitement toiture bordeaux,278,0,0.32,SURVEILLER,/traitement-toiture-bordeaux (90i/p21.2) | /traitement-hydrofuge-toiture-bordeaux (67i/p10.9) | /demande-devis (53i/p19.4)
-couverture toiture gironde,249,0,0.4,SURVEILLER,/ (99i/p2.9) | /couvreur-gironde (68i/p67.3) | /demande-devis (63i/p23.6)
-pose toiture gironde,248,0,0.3,SURVEILLER,/demande-devis (75i/p15.5) | /couvreur-gironde (60i/p73.9) | /toiture-neuve-bordeaux (56i/p45.0)
-réparation fuite toiture pessac,222,0,0.55,SURVEILLER,/reparation-toiture-pessac (122i/p7.1) | /couvreur-pessac (98i/p19.3)
-couverture toit gironde,219,0,0.42,SURVEILLER,/ (93i/p2.9) | /toiture-neuve-bordeaux (65i/p51.8) | /couvreur-gironde (61i/p70.9)
-urgence-fuite toiture dans la gironde,202,0,0.5,SURVEILLER,/urgence-fuite-toiture-bordeaux (102i/p1.7) | /urgence (82i/p26.5)
-entreprise traitement toiture talence,200,0,0.74,SURVEILLER,/realisations/demoussage-toiture-talence-lichens-2026 (148i/p18.7) | /couvreur-talence (52i/p30.6)
-toiture neuve gironde,195,0,0.55,SURVEILLER,/toiture-neuve-bordeaux (107i/p3.7) | / (72i/p45.4)
-réparation toiture bordeaux,194,0,0.69,SURVEILLER,/ (134i/p33.0) | /reparation-toiture-bordeaux (35i/p29.9)
-demoussage toiture bordeaux,193,1,0.48,SURVEILLER,/nettoyage-toiture-bordeaux (92i/p21.2) | /demoussage-toiture-bordeaux (62i/p34.2) | /traitement-toiture-bordeaux (23i/p17.4)
-entretien toiture gironde,193,0,0.5,SURVEILLER,/ (97i/p39.0) | /nettoyage-toiture-bordeaux (96i/p15.6)
-capotage toiture bordeaux,187,0,0.48,SURVEILLER,/capotage-toiture-bordeaux (89i/p1.9) | /reparation-toiture-bordeaux (26i/p48.5) | / (24i/p15.2)
-réparation toiture gironde,183,0,0.86,BENIGNE,/ (158i/p25.7) | /demande-devis (24i/p10.8)
-intervention urgente toiture bordeaux,158,0,0.47,SURVEILLER,/urgence-fuite-toiture-bordeaux (74i/p3.5) | /urgence (67i/p26.1)
-installation toiture bordeaux,157,0,0.55,SURVEILLER,/toiture-neuve-bordeaux (86i/p13.3) | / (62i/p56.7)
-couvreur bordeaux bastide,155,0,0.75,SURVEILLER,/couvreur-bordeaux-rive-droite (117i/p9.5) | / (20i/p64.7) | /couvreur-bordeaux (18i/p35.4)
-prix nettoyage toiture hydrofuge bordeaux,151,0,0.54,SURVEILLER,/traitement-hydrofuge-toiture-bordeaux (82i/p2.2) | /nettoyage-toiture-bordeaux (52i/p1.3) | /guides/prix-demoussage-toiture-bordeaux (17i/p6.3)
-pose de tuile bordeaux,147,0,0.37,SURVEILLER,/toiture-neuve-bordeaux (55i/p7.9) | /installation-velux-bordeaux (47i/p34.6) | /faitage-toiture-bordeaux (36i/p65.0)
-installation zinguerie gironde,141,0,0.72,SURVEILLER,/zinguerie-bordeaux (101i/p7.1) | / (39i/p29.9)
-démoussage bordeaux,139,0,0.47,SURVEILLER,/traitement-toiture-bordeaux (66i/p11.6) | /nettoyage-toiture-bordeaux (36i/p28.3) | /demoussage-toiture-bordeaux (34i/p40.1)
-nettoyage et entretien toiture bordeaux,136,0,0.63,SURVEILLER,/nettoyage-toiture-bordeaux (86i/p12.7) | /tarifs (40i/p49.4)
-artisan couvreur gironde,131,0,0.36,SURVEILLER,/ (47i/p17.5) | /couvreur-gironde (44i/p42.4) | /contact (24i/p55.5)
-tuile bordeaux,130,0,0.66,SURVEILLER,/toiture-neuve-bordeaux (86i/p25.0) | /faitage-toiture-bordeaux (44i/p48.7)
-devis zinguerie,129,0,0.84,BENIGNE,/demande-devis (108i/p24.6) | /tarifs (21i/p36.8)
-rénovation toiture gironde,129,0,0.69,SURVEILLER,/ (89i/p17.4) | /demande-devis (40i/p15.8)
-entreprise de couverture mérignac,126,0,0.74,SURVEILLER,/ (93i/p19.8) | /couvreur-merignac (22i/p42.0)
-réparation charpente gironde,122,0,0.89,BENIGNE,/charpente-bordeaux (109i/p12.6) | / (13i/p12.0)
-couvreur urgence,118,0,0.77,SURVEILLER,/urgence (91i/p23.6) | /urgence-fuite-toiture-bordeaux (16i/p9.7)
-réparation rive urgence,114,0,0.82,BENIGNE,/urgence-fuite-toiture-bordeaux (94i/p35.8) | /urgence (19i/p32.3)
-réparation fuite toiture talence,108,0,0.84,BENIGNE,/couvreur-talence (91i/p5.8) | /reparation-toiture-talence (13i/p4.8)
-couvreur 33,107,0,0.66,SURVEILLER,/couvreur-gironde (71i/p17.7) | / (22i/p26.1) | /contact (14i/p61.8)
-controle charpente bordeaux,103,0,0.79,SURVEILLER,/charpente-bordeaux (81i/p10.8) | / (19i/p20.8)
-installation de velux gironde,101,0,0.81,BENIGNE,/installation-velux-bordeaux (82i/p12.4) | / (19i/p6.9)
-couvreur batiment industriel gironde,98,0,0.51,SURVEILLER,/ (50i/p44.0) | /couvreur-gironde (48i/p50.5)
-artisan couvreur bordeaux,97,0,0.89,BENIGNE,/ (86i/p23.3) | /couvreur-bordeaux (11i/p27.4)
-artisan toiture bordeaux,97,0,0.8,BENIGNE,/ (78i/p30.2) | /couvreur-bordeaux (19i/p37.5)
-répararation fuite toiture pessac,97,0,0.88,BENIGNE,/reparation-toiture-pessac (85i/p2.1) | /couvreur-pessac (12i/p4.1)
-réparation velux gironde,94,0,0.87,BENIGNE,/installation-velux-bordeaux (82i/p14.0) | / (12i/p14.5)
-couvreur aquitaine,91,0,0.86,BENIGNE,/ (78i/p54.5) | /contact (13i/p84.9)
-réparation de toiture bordeaux,87,0,0.71,SURVEILLER,/ (62i/p29.7) | /reparation-toiture-bordeaux (15i/p32.7)
-artisan couvreur et charpentier en gironde,68,0,0.72,SURVEILLER,/couvreur-gironde (49i/p54.8) | / (19i/p14.2)
-traitement anti mousse gironde,62,0,0.69,SURVEILLER,/demoussage-toiture-bordeaux (43i/p9.7) | /nettoyage-toiture-bordeaux (17i/p12.0)
-couvreur batiment industriel saint emilion,53,0,0.7,SURVEILLER,/ (37i/p75.4) | /couvreur-merignac (14i/p84.9)
-réparation toiture urgence,46,0,0.87,BENIGNE,/urgence (40i/p45.8) | /urgence-fuite-toiture-bordeaux (6i/p20.2)
-couvreur à bordeaux,45,0,0.8,BENIGNE,/ (36i/p32.1) | /couvreur-bordeaux (9i/p36.8)
-traitement toiture bordeaux,42,0,0.33,SURVEILLER,/traitement-toiture-bordeaux (14i/p24.7) | /nettoyage-toiture-bordeaux (12i/p37.1) | /tarifs (9i/p15.1)
-urgence fuite toiture bassin d'arcachon,41,0,0.85,BENIGNE,/couvreur-arcachon (35i/p9.4) | /urgence-fuite-toiture-bordeaux (5i/p5.2)
-charpentier couvreur gironde,40,0,0.53,SURVEILLER,/ (21i/p10.0) | /couvreur-gironde (10i/p45.7) | /demande-devis (7i/p43.6)
-pose de bac acier toiture en gironde,39,0,0.44,SURVEILLER,/realisations/toiture-bac-acier-merignac-2024 (17i/p3.0) | /toiture-neuve-bordeaux (10i/p18.6) | /realisations (9i/p54.6)
-couvreur zingueur gironde,34,0,0.5,SURVEILLER,/ (17i/p21.8) | /couvreur-gironde (12i/p39.2) | /demande-devis (4i/p30.8)
-couvreur urgence bordeaux,32,1,0.38,SURVEILLER,/urgence (12i/p18.6) | /urgence-fuite-toiture-bordeaux (10i/p17.1) | / (6i/p44.0)
-couvreur autour de moi,32,0,0.41,SURVEILLER,/ (13i/p29.0) | /couvreur-eysines (6i/p14.2) | /couvreur-gironde (6i/p17.8)
+query,imp,clics,part_dominante,severite
+couvreur bordeaux,1765,3,0.67,SURVEILLER
+couvreur gironde,1710,0,0.37,SURVEILLER
+couvreur mérignac,639,1,0.63,SURVEILLER
+nettoyage toiture bordeaux,590,1,0.79,SURVEILLER
+nettoyage de toiture bordeaux,470,0,0.39,SURVEILLER
+couverture gironde,384,14,0.4,SURVEILLER
+entretien toiture bordeaux,311,0,0.64,SURVEILLER
+pose couverture gironde,294,0,0.3,SURVEILLER
+service couverture gironde,281,0,0.29,SURVEILLER
+démoussage toiture bordeaux,261,0,0.5,SURVEILLER
+nettoyage toiture gironde,258,0,0.57,SURVEILLER
+réparation fissure maison talence,242,0,0.79,SURVEILLER
+couvreur merignac,237,2,0.82,BENIGNE
+pose toiture gironde,232,0,0.31,SURVEILLER
+entreprise traitement toiture bordeaux,227,0,0.37,SURVEILLER
+couverture toit gironde,215,0,0.39,SURVEILLER
+couverture toiture gironde,210,0,0.42,SURVEILLER
+réparation fuite toiture pessac,193,0,0.51,SURVEILLER
+entretien toiture gironde,170,0,0.54,SURVEILLER
+entreprise traitement toiture talence,169,0,0.78,SURVEILLER
+réparation toiture gironde,157,0,0.79,SURVEILLER
+toiture neuve gironde,154,0,0.53,SURVEILLER
+capotage toiture bordeaux,152,0,0.48,SURVEILLER
+tuile bordeaux,142,0,0.58,SURVEILLER
+urgence-fuite toiture dans la gironde,140,0,0.54,SURVEILLER
+démoussage bordeaux,139,0,0.48,SURVEILLER
+demoussage toiture bordeaux,134,1,0.51,SURVEILLER
+installation toiture bordeaux,134,0,0.6,SURVEILLER
+devis zinguerie,120,0,0.75,SURVEILLER
+artisan couvreur gironde,115,0,0.37,SURVEILLER
+rénovation toiture gironde,113,0,0.62,SURVEILLER
+prix nettoyage toiture hydrofuge bordeaux,109,0,0.45,SURVEILLER
+installation zinguerie gironde,102,0,0.84,BENIGNE
+intervention urgente toiture bordeaux,100,0,0.47,SURVEILLER
+urgence fuite toiture,97,1,0.69,SURVEILLER
+traitement hydrofuge gironde,96,0,0.82,BENIGNE
+pose de tuile bordeaux,92,0,0.37,SURVEILLER
+nettoyage et entretien toiture bordeaux,88,0,0.66,SURVEILLER
+couvreur aquitaine,83,0,0.78,SURVEILLER
+couvreur batiment industriel gironde,79,0,0.52,SURVEILLER
+couvreur 33,75,0,0.75,SURVEILLER
+artisan couvreur et charpentier en gironde,65,0,0.85,BENIGNE
+réparation rive urgence,62,0,0.71,SURVEILLER
+traitement anti mousse gironde,39,0,0.49,SURVEILLER
+couvreur urgence bordeaux,34,1,0.38,SURVEILLER
+charpentier couvreur gironde,34,0,0.44,SURVEILLER
+couvreur zingueur gironde,32,0,0.47,SURVEILLER
+couvreur à bordeaux,32,0,0.84,BENIGNE
