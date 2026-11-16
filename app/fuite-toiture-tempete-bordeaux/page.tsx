@@ -29,7 +29,7 @@ export default function Page() {
             </>
           ),
           heroSubtitle:
-            "Tuiles arrachées, faîtage envolé, fuite déclarée après un coup de vent ? Nous bâchons en urgence sous 30 min à 2h ET constituons votre dossier d'indemnisation tempête / catastrophe naturelle. Couvreur mérignacais direct depuis 2005. ☎ 07 68 69 78 48.",
+            "Tuiles arrachées, faîtage envolé, fuite déclarée après un coup de vent ? Nous bâchons en urgence sous 30 min à 2h ET constituons votre dossier d'indemnisation tempête / catastrophe naturelle. Couvreur mérignacais direct depuis 2019. ☎ 07 68 69 78 48.",
           shortTitle: 'Fuite après tempête',
 
           authorBlock: {

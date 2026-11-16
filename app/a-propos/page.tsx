@@ -51,15 +51,15 @@ export default function Page() {
     <>
       <Hero
         variant="ville"
-        eyebrow="À propos · Mérignac · depuis 2005"
+        eyebrow="À propos · Mérignac · depuis 2019"
         title={
           <>
-            20 ans de toiture en Gironde,{' '}
+            Six ans de toiture en Gironde,{' '}
             <span className="text-[var(--color-terre)]">une équipe locale</span>,
             un engagement clair.
           </>
         }
-        subtitle="Couverture Gironde est une entreprise artisanale de couverture, zinguerie et entretien de toiture basée à Mérignac. Nous intervenons sur Bordeaux Métropole et toute la Gironde depuis 2005, sans sous-traitance, avec une seule règle : faire un travail dont nous serions fiers chez nous."
+        subtitle="Couverture Gironde est une entreprise artisanale de couverture, zinguerie et entretien de toiture basée à Mérignac. Nous intervenons sur Bordeaux Métropole et toute la Gironde depuis 2019, sans sous-traitance, avec une seule règle : faire un travail dont nous serions fiers chez nous."
         breadcrumbSlug={PAGE.slug}
       />
 
@@ -116,7 +116,7 @@ export default function Page() {
           <div className="prose prose-lg max-w-none text-[1.0625rem] text-[var(--color-gris-600)] leading-relaxed space-y-4 [&_strong]:text-[var(--color-ardoise)]">
             <p>
               <strong>Liroy Delsuc</strong> est couvreur-zingueur et fondateur
-              de Couverture Gironde. Installé à Mérignac depuis 2005, il a
+              de Couverture Gironde. Installé à Mérignac depuis 2019, il a
               construit l'entreprise sur une conviction simple : un artisan
               doit rester proche de ses clients, accessible et responsable de
               chaque chantier qu'il signe. C'est cette ligne directrice qui
@@ -304,7 +304,7 @@ export default function Page() {
               Atelier et bureau à Mérignac
             </h2>
             <p className="text-lead text-[var(--color-gris-300)]">
-              Notre atelier est notre base depuis 2005. C'est là que nous
+              Notre atelier est notre base depuis 2019. C'est là que nous
               préparons les zingueries sur mesure, stockons les matériaux et
               organisons les chantiers.
             </p>

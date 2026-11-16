@@ -53,7 +53,7 @@ export default function HomePage() {
           <>
             Couvreur à{' '}
             <span className="text-[var(--color-terre)]">Bordeaux</span> et en
-            Gironde — Couverture Gironde, artisan depuis 2005
+            Gironde — Couverture Gironde, artisan depuis 2019
           </>
         }
         subtitle="Liroy Delsuc, couvreur-zingueur, atelier au 65 rue de Malbos à Mérignac. Démoussage, nettoyage, réparation, urgence 7j/7 sur Bordeaux Métropole et toute la Gironde. Devis gratuit sous 24h, garantie décennale, 5/5 sur 57 avis Google."

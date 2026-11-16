@@ -33,8 +33,8 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (60 km)',
-            bio: "Je réalise la zinguerie sur Arcachon et le Bassin depuis 2005. Sur le Bassin, air salin agressif = zinc marine prépatiné OBLIGATOIRE. Un zinc standard s'oxyde en 5-10 ans en bord de mer. Journées d'intervention groupées Arcachon + La Teste + Le Pyla pour maîtriser les frais de déplacement. Soudure étain sur place pour étanchéité 30-50 ans.",
-            badges: ['Depuis 2005', 'Décennale active', '5/5 sur 57 avis Google', 'Zinc marine anti-air-salin'],
+            bio: "Je réalise la zinguerie sur Arcachon et le Bassin depuis 2019. Sur le Bassin, air salin agressif = zinc marine prépatiné OBLIGATOIRE. Un zinc standard s'oxyde en 5-10 ans en bord de mer. Journées d'intervention groupées Arcachon + La Teste + Le Pyla pour maîtriser les frais de déplacement. Soudure étain sur place pour étanchéité 30-50 ans.",
+            badges: ['Depuis 2019', 'Décennale active', '5/5 sur 57 avis Google', 'Zinc marine anti-air-salin'],
           },
 
           atelier: {
@@ -50,7 +50,7 @@ export default function Page() {
             itineraireUrl: 'https://www.google.com/maps/dir//65+rue+de+Malbos,+33700+M%C3%A9rignac',
           },
         heroSubtitle:
-          "Zinguerie à Arcachon et sur le Bassin par artisan couvreur-zingueur depuis 2005. Zinc naturel patiné et prépatiné adapté à l'air salin, gouttières marine, noues et chéneaux dimensionnés. Soudure étain sur place, garantie 30 ans. Devis gratuit sous 24h.",
+          "Zinguerie à Arcachon et sur le Bassin par artisan couvreur-zingueur depuis 2019. Zinc naturel patiné et prépatiné adapté à l'air salin, gouttières marine, noues et chéneaux dimensionnés. Soudure étain sur place, garantie 30 ans. Devis gratuit sous 24h.",
         presentation: (
           <>
             <p>

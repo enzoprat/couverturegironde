@@ -24,11 +24,11 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Mérignac</span> depuis
-              2005 — atelier 65 rue de Malbos
+              2019 — atelier 65 rue de Malbos
             </>
           ),
           heroSubtitle:
-            "Vous cherchez un couvreur vraiment basé à Mérignac ? Notre atelier est au 65 rue de Malbos depuis 2005. Intervention 15-30 min en heures ouvrées, sans surcoût de déplacement, dans tous les quartiers merignacais. Appel direct 07 68 69 78 48. Devis gratuit sous 24h.",
+            "Vous cherchez un couvreur vraiment basé à Mérignac ? Notre atelier est au 65 rue de Malbos depuis 2019. Intervention 15-30 min en heures ouvrées, sans surcoût de déplacement, dans tous les quartiers merignacais. Appel direct 07 68 69 78 48. Devis gratuit sous 24h.",
 
           // ————————————————————————————————————————————————
           // AUTEUR — E-E-A-T maximal (Liroy IS mérignacais)
@@ -36,9 +36,9 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur de Couverture Gironde — Mérignac',
-            bio: "Artisan couvreur mérignacais depuis 2005. Atelier au 65 rue de Malbos, à quelques minutes de tous les quartiers de la commune. Chaque devis rédigé et signé par moi. Chaque chantier supervisé par moi. Aucune sous-traitance. Le bâti merignacais, je le connais quartier par quartier.",
+            bio: "Artisan couvreur mérignacais depuis 2019. Atelier au 65 rue de Malbos, à quelques minutes de tous les quartiers de la commune. Chaque devis rédigé et signé par moi. Chaque chantier supervisé par moi. Aucune sous-traitance. Le bâti merignacais, je le connais quartier par quartier.",
             badges: [
-              'Atelier Mérignac depuis 2005',
+              'Atelier Mérignac depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 15-30 min (ouvré)',
@@ -49,7 +49,7 @@ export default function Page() {
             <>
               <p>
                 Mérignac est <strong>notre ville</strong>. Notre dépôt, notre
-                atelier et nos équipes sont implantés ici depuis 2005, au{' '}
+                atelier et nos équipes sont implantés ici depuis 2019, au{' '}
                 <strong>65 rue de Malbos</strong>. Nous y stockons nos
                 matériaux, préparons nos zingueries sur mesure, organisons nos
                 chantiers du quotidien. Cette ancrage géographique n'est pas
@@ -185,7 +185,7 @@ export default function Page() {
             codePostal: '33700',
             ville: 'Mérignac',
             intro:
-              "Notre siège et notre atelier sont physiquement au 65 rue de Malbos à Mérignac depuis 2005. Vous pouvez passer voir le dépôt : c'est un atelier de couvreur classique, avec stock de tuiles, matériaux et zinguerie sur mesure. Aucun bureau de façade. C'est cette implantation qui permet une intervention en 15-30 min sur toute la commune.",
+              "Notre siège et notre atelier sont physiquement au 65 rue de Malbos à Mérignac depuis 2019. Vous pouvez passer voir le dépôt : c'est un atelier de couvreur classique, avec stock de tuiles, matériaux et zinguerie sur mesure. Aucun bureau de façade. C'est cette implantation qui permet une intervention en 15-30 min sur toute la commune.",
             horaires: [
               { jours: 'Lundi – Vendredi', heures: '6h00 – 22h00' },
               { jours: 'Samedi – Dimanche', heures: 'Urgences 7j/7' },
@@ -200,7 +200,7 @@ export default function Page() {
             {
               title: 'Atelier sur place rue de Malbos',
               description:
-                "Notre dépôt et notre atelier sont à Mérignac depuis 2005. Pas de déplacement intersites à facturer, pas de logistique à coordonner : vous nous joignez et on est là.",
+                "Notre dépôt et notre atelier sont à Mérignac depuis 2019. Pas de déplacement intersites à facturer, pas de logistique à coordonner : vous nous joignez et on est là.",
             },
             {
               title: 'Intervention urgence en 15-30 minutes',
@@ -310,9 +310,9 @@ export default function Page() {
                 "Pour les urgences (fuite déclarée, dégât tempête), nous sommes généralement sur place en 15 à 30 minutes en heures ouvrées. Notre atelier étant rue de Malbos, nous traversons Mérignac en quelques minutes (Capeyron 10 min, Beutre 15 min, Arlac 15 min, Bourranville 20 min, Pichey 20 min, Chemin-Long 25 min). Pour les visites de diagnostic gratuit, nous proposons un rendez-vous sous 24-48h ouvrées, souvent dans la journée si nous sommes déjà sur la commune pour un autre chantier.",
             },
             {
-              question: 'Vous êtes vraiment basés à Mérignac depuis 2005 ?',
+              question: 'Vous êtes vraiment basés à Mérignac depuis 2019 ?',
               answer:
-                "Oui. Notre atelier et notre siège social sont au 65 rue de Malbos, 33700 Mérignac, depuis 2005. C'est public, vérifiable sur les registres du commerce et sur notre fiche Google Business Profile. Vous pouvez passer voir l'atelier — c'est un dépôt de couvreur classique avec stock matériaux (tuiles, zinc, mortiers), pas un bureau de façade. Ouvert lundi-vendredi 6h-22h.",
+                "Oui. Notre atelier et notre siège social sont au 65 rue de Malbos, 33700 Mérignac, depuis 2019. C'est public, vérifiable sur les registres du commerce et sur notre fiche Google Business Profile. Vous pouvez passer voir l'atelier — c'est un dépôt de couvreur classique avec stock matériaux (tuiles, zinc, mortiers), pas un bureau de façade. Ouvert lundi-vendredi 6h-22h.",
             },
             {
               question:

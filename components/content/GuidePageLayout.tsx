@@ -102,7 +102,7 @@ export function GuidePageLayout({ content }: { content: GuidePageContent }) {
               >
                 Liroy Delsuc
               </a>{' '}
-              · Couvreur-zingueur, Couverture Gironde, depuis 2005
+              · Couvreur-zingueur, Couverture Gironde, depuis 2019
             </span>
           </div>
         </Container>

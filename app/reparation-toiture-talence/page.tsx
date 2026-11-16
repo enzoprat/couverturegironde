@@ -32,8 +32,8 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (9 km de Talence)',
-            bio: "Je répare les toitures talençaises depuis 2005. Sur bâti patrimonial (échoppes tuile canal Thouars/Peixotto, maisons bourgeoises ardoise), mortier chaux OBLIGATOIRE. Intervention urgence 30-60 min heures ouvrées depuis Mérignac (9 km). Prise en charge démarches ABF si secteur classé.",
-            badges: ['Depuis 2005', 'Décennale active', '5/5 sur 57 avis Google', 'Mortier chaux bâti ancien'],
+            bio: "Je répare les toitures talençaises depuis 2019. Sur bâti patrimonial (échoppes tuile canal Thouars/Peixotto, maisons bourgeoises ardoise), mortier chaux OBLIGATOIRE. Intervention urgence 30-60 min heures ouvrées depuis Mérignac (9 km). Prise en charge démarches ABF si secteur classé.",
+            badges: ['Depuis 2019', 'Décennale active', '5/5 sur 57 avis Google', 'Mortier chaux bâti ancien'],
           },
 
           atelier: {
@@ -49,7 +49,7 @@ export default function Page() {
             itineraireUrl: 'https://www.google.com/maps/dir//65+rue+de+Malbos,+33700+M%C3%A9rignac',
           },
         heroSubtitle:
-          "Réparation fuite toiture à Talence par artisan couvreur depuis 2005. Spécialiste échoppes bordelaises tuile canal, maisons bourgeoises ardoise, faîtages scellés chaux. Intervention 30-60 min depuis Mérignac (9 km). Devis 24h, garantie décennale.",
+          "Réparation fuite toiture à Talence par artisan couvreur depuis 2019. Spécialiste échoppes bordelaises tuile canal, maisons bourgeoises ardoise, faîtages scellés chaux. Intervention 30-60 min depuis Mérignac (9 km). Devis 24h, garantie décennale.",
         presentation: (
           <>
             <p>
@@ -102,7 +102,7 @@ export default function Page() {
           {
             title: 'Spécialiste bâti ancien talençais',
             description:
-              "Échoppes bordelaises, maisons de maître Peixotto, hôtels particuliers : nous travaillons ces typologies quotidiennement depuis 2005 avec les techniques traditionnelles (chaux, clous cuivre, zinc soudé étain).",
+              "Échoppes bordelaises, maisons de maître Peixotto, hôtels particuliers : nous travaillons ces typologies quotidiennement depuis 2019 avec les techniques traditionnelles (chaux, clous cuivre, zinc soudé étain).",
           },
           {
             title: 'Intervention urgence 30-60 min',

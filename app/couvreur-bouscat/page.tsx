@@ -24,16 +24,16 @@ export default function Page() {
             <>
               Couvreur au{' '}
               <span className="text-[var(--color-terre)]">Bouscat</span> depuis
-              2005 — échoppes patrimoniales tuile canal + zinc
+              2019 — échoppes patrimoniales tuile canal + zinc
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (5 km du Bouscat)',
-            bio: "Je couvre Le Bouscat depuis 2005 depuis mon atelier de Mérignac (5 km, 10 min). Le Bouscat concentre un patrimoine architectural cossu : échoppes bordelaises XIXe en tuile canal traditionnelle, maisons de maître Champ-de-Courses/Lyautey en ardoise. La demande d'entretien y est forte car les propriétaires valorisent leur bâti. Techniques traditionnelles (mortier chaux, clous cuivre, zinc soudé étain) obligatoires pour respecter le caractère.",
+            bio: "Je couvre Le Bouscat depuis 2019, depuis mon atelier de Mérignac (5 km, 10 min). Le Bouscat concentre un patrimoine architectural cossu : échoppes bordelaises XIXe en tuile canal traditionnelle, maisons de maître Champ-de-Courses/Lyautey en ardoise. La demande d'entretien y est forte car les propriétaires valorisent leur bâti. Techniques traditionnelles (mortier chaux, clous cuivre, zinc soudé étain) obligatoires pour respecter le caractère.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 15-30 min',
@@ -57,7 +57,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur au Bouscat depuis 2005, atelier à Mérignac (5 km, 15-30 min). Spécialiste patrimoine cossu : échoppes tuile canal XIXe, maisons de maître Champ-de-Courses/Lyautey ardoise, zinc soudé étain. Décennale, 5/5 sur 57 avis Google.",
+            "Couvreur-zingueur au Bouscat depuis 2019, atelier à Mérignac (5 km, 15-30 min). Spécialiste patrimoine cossu : échoppes tuile canal XIXe, maisons de maître Champ-de-Courses/Lyautey ardoise, zinc soudé étain. Décennale, 5/5 sur 57 avis Google.",
         contexteLocal: (
           <>
             <p>
@@ -146,9 +146,9 @@ export default function Page() {
               "Réponse sous 24h ouvrées, devis détaillé ligne par ligne, sans engagement. Aucun frais de déplacement ni d'établissement de devis.",
           },
           {
-            title: 'Garantie décennale active depuis 2005',
+            title: 'Garantie décennale active depuis 2019',
             description:
-              "20 ans d'exercice à Bordeaux Métropole, assurance décennale en cours, justificatifs fournis avec le devis.",
+              "Six ans d'exercice à Bordeaux Métropole, assurance décennale en cours, justificatifs fournis avec le devis.",
           },
         ],
         tarifsLines: [

@@ -71,7 +71,7 @@ export default function Page() {
             <p className="text-lead mb-10 text-[var(--color-gris-300)] max-w-3xl">
               Mise hors d'eau dans la journée en heures ouvrées (2-4h en
               moyenne sur Bordeaux Métropole). Devis de réparation détaillé
-              sous 48h. Couvreur depuis 2005, garantie décennale, aucune
+              sous 48h. Couvreur depuis 2019, garantie décennale, aucune
               surfacturation urgence.
             </p>
 

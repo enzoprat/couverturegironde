@@ -24,16 +24,16 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Cenon</span> rive
-              droite depuis 2005 — coteaux + Palmer + Beauval
+              droite depuis 2019 — coteaux + Palmer + Beauval
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (15 km)',
-            bio: "Je couvre Cenon depuis 2005 depuis mon atelier de Mérignac (15 km, 20 min via Pont d'Aquitaine). Cenon est un défi topographique : coteaux du Haut Cenon en tuile canal ancienne, plateau Palmer avec toits-terrasses collectifs, pavillonnaire pentu Beauval. Les vents d'ouest venus de la Garonne accélèrent la dégradation des faîtages (30-40 % plus vite qu'en plaine). Dimensionnement gouttières section renforcée obligatoire sur les versants pentus.",
+            bio: "Je couvre Cenon depuis 2019, depuis mon atelier de Mérignac (15 km, 20 min via Pont d'Aquitaine). Cenon est un défi topographique : coteaux du Haut Cenon en tuile canal ancienne, plateau Palmer avec toits-terrasses collectifs, pavillonnaire pentu Beauval. Les vents d'ouest venus de la Garonne accélèrent la dégradation des faîtages (30-40 % plus vite qu'en plaine). Dimensionnement gouttières section renforcée obligatoire sur les versants pentus.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 30-45 min',
@@ -57,7 +57,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur artisan à Cenon depuis 2005, atelier à Mérignac (15 km). Spécialiste topographie contrastée : coteaux Haut Cenon tuile canal, plateau Palmer toits-terrasses, pavillonnaire Beauval. Vents d'ouest = gouttières section renforcée obligatoire. Devis 24h.",
+            "Couvreur-zingueur artisan à Cenon depuis 2019, atelier à Mérignac (15 km). Spécialiste topographie contrastée : coteaux Haut Cenon tuile canal, plateau Palmer toits-terrasses, pavillonnaire Beauval. Vents d'ouest = gouttières section renforcée obligatoire. Devis 24h.",
         contexteLocal: (
           <>
             <p>
@@ -130,7 +130,7 @@ export default function Page() {
               Bordeaux Centre.
             </p>
             <p>
-              Couverture Gironde intervient à Cenon depuis 2005. Nous
+              Couverture Gironde intervient à Cenon depuis 2019. Nous
               travaillons en <strong>direct sans sous-traitance</strong> :
               l'artisan qui se déplace pour le diagnostic est celui qui
               revient sur le chantier, qui supervise les travaux et qui

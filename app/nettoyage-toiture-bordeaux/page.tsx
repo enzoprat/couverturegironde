@@ -35,9 +35,9 @@ export default function Page() {
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "Je fais du nettoyage professionnel depuis 2005 sur Bordeaux Métropole. Aucun karcher grand public utilisé sur nos chantiers : la pression et la buse sont adaptées au matériau, c'est ce qui distingue un nettoyage durable d'un traitement qui dégrade la tuile en quelques minutes. Chaque nettoyage inclut une inspection complète de la toiture avec repérage des points faibles.",
+          bio: "Je fais du nettoyage professionnel depuis 2019 sur Bordeaux Métropole. Aucun karcher grand public utilisé sur nos chantiers : la pression et la buse sont adaptées au matériau, c'est ce qui distingue un nettoyage durable d'un traitement qui dégrade la tuile en quelques minutes. Chaque nettoyage inclut une inspection complète de la toiture avec repérage des points faibles.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Pression adaptée matériau',

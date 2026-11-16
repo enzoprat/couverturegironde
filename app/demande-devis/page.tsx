@@ -108,7 +108,7 @@ export default function Page() {
               </div>
 
               <ul className="space-y-3">
-                <Guarantee icon={<ShieldCheck />} text="Assurance décennale active depuis 2005" />
+                <Guarantee icon={<ShieldCheck />} text="Assurance décennale active depuis 2019" />
                 <Guarantee icon={<Clock />} text={`${TRUST.responseTimeHours}h de délai de réponse moyen`} />
                 <Guarantee icon={<Check />} text="Aucune sous-traitance, équipe interne" />
                 <Guarantee icon={<Check />} text="Devis et déplacement gratuits" />

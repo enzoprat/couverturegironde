@@ -35,9 +35,9 @@ export default function Page() {
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-charpentier, fondateur — atelier Mérignac',
-          bio: "Une toiture neuve est un chantier structurant qui doit tenir 50-80 ans. Depuis 2005, je réalise construction neuve, extension et réfection complète en MAÎTRISE D'ŒUVRE UNIQUE : charpente, couverture, zinguerie, isolation par mon équipe. Pas de sous-traitance en cascade — un seul interlocuteur du devis à la garantie décennale. Sur bâti neuf, DTU 40.211 respecté systématiquement.",
+          bio: "Une toiture neuve est un chantier structurant qui doit tenir 50-80 ans. Depuis 2019, je réalise construction neuve, extension et réfection complète en MAÎTRISE D'ŒUVRE UNIQUE : charpente, couverture, zinguerie, isolation par mon équipe. Pas de sous-traitance en cascade — un seul interlocuteur du devis à la garantie décennale. Sur bâti neuf, DTU 40.211 respecté systématiquement.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Maîtrise d\u2019œuvre unique',

@@ -26,16 +26,16 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Gradignan</span> depuis
-              2005 — pavillons boisés, hydrofuge indispensable
+              2019 — pavillons boisés, hydrofuge indispensable
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (12 km)',
-            bio: "Je couvre Gradignan depuis 2005 depuis mon atelier de Mérignac (12 km, 25 min). Gradignan est LE cas typique où l'hydrofuge après démoussage est INDISPENSABLE : couvert arboré très dense (parc bordelais, jardins des pavillons), versants nord ombragés, humidité retenue. Sans hydrofuge, les mousses reviennent en 2-3 ans après un démoussage. Avec hydrofuge, on tient 8-10 ans — ROI imbattable sur Gradignan.",
+            bio: "Je couvre Gradignan depuis 2019, depuis mon atelier de Mérignac (12 km, 25 min). Gradignan est LE cas typique où l'hydrofuge après démoussage est INDISPENSABLE : couvert arboré très dense (parc bordelais, jardins des pavillons), versants nord ombragés, humidité retenue. Sans hydrofuge, les mousses reviennent en 2-3 ans après un démoussage. Avec hydrofuge, on tient 8-10 ans — ROI imbattable sur Gradignan.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 45-75 min',
@@ -59,7 +59,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur à Gradignan depuis 2005, atelier à Mérignac (12 km). Spécialiste pavillons sous couvert arboré : démoussage + hydrofuge OBLIGATOIRE pour tenir 8-10 ans. Intervention 45-75 min, décennale, 5/5 sur 57 avis Google.",
+            "Couvreur-zingueur à Gradignan depuis 2019, atelier à Mérignac (12 km). Spécialiste pavillons sous couvert arboré : démoussage + hydrofuge OBLIGATOIRE pour tenir 8-10 ans. Intervention 45-75 min, décennale, 5/5 sur 57 avis Google.",
         contexteLocal: (
           <>
             <p>
@@ -149,7 +149,7 @@ export default function Page() {
           {
             title: 'Garantie décennale + RC active',
             description:
-              "20 ans d'exercice, assurance décennale en cours, justificatifs fournis avec le devis. Vous êtes protégé 10 ans.",
+              "Six ans d'exercice, assurance décennale en cours, justificatifs fournis avec le devis. Vous êtes protégé 10 ans.",
           },
         ],
         tarifsLines: [

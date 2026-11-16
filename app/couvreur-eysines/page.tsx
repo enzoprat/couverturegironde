@@ -24,16 +24,16 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Eysines</span> depuis
-              2005 — atelier voisin (4 km), urgence 15-30 min
+              2019 — atelier voisin (4 km), urgence 15-30 min
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (4 km d\u2019Eysines)',
-            bio: "Je couvre Eysines depuis 2005 depuis mon atelier de Mérignac (4 km, 8 min). C'est ma commune voisine — les délais et tarifs sont identiques à ceux de Mérignac. Eysines présente un mix pavillonnaire + habitat maraîcher traditionnel (Le Vigean, Migron) avec tuile canal sur bâtisses anciennes. Sur ce bâti maraîcher patrimonial, techniques traditionnelles (mortier chaux, tuile récupération) essentielles.",
+            bio: "Je couvre Eysines depuis 2019, depuis mon atelier de Mérignac (4 km, 8 min). C'est ma commune voisine — les délais et tarifs sont identiques à ceux de Mérignac. Eysines présente un mix pavillonnaire + habitat maraîcher traditionnel (Le Vigean, Migron) avec tuile canal sur bâtisses anciennes. Sur ce bâti maraîcher patrimonial, techniques traditionnelles (mortier chaux, tuile récupération) essentielles.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 15-30 min',
@@ -57,7 +57,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur à Eysines depuis 2005, atelier à Mérignac (4 km, 8 min). Commune voisine directe : intervention 15-30 min, tarifs identiques à Mérignac. Spécialiste pavillonnaire + habitat maraîcher traditionnel Le Vigean/Migron. 5/5 sur 57 avis Google, décennale.",
+            "Couvreur-zingueur à Eysines depuis 2019, atelier à Mérignac (4 km, 8 min). Commune voisine directe : intervention 15-30 min, tarifs identiques à Mérignac. Spécialiste pavillonnaire + habitat maraîcher traditionnel Le Vigean/Migron. 5/5 sur 57 avis Google, décennale.",
         contexteLocal: (
           <>
             <p>
@@ -143,7 +143,7 @@ export default function Page() {
           {
             title: 'Garantie décennale + assurance RC active',
             description:
-              "20 ans d'exercice, justificatifs fournis avec le devis. Vous êtes protégé 10 ans après réception du chantier.",
+              "Six ans d'exercice, justificatifs fournis avec le devis. Vous êtes protégé 10 ans après réception du chantier.",
           },
         ],
         tarifsLines: [

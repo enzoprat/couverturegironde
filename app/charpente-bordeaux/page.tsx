@@ -29,15 +29,15 @@ export default function Page() {
           </>
         ),
         heroSubtitle:
-          "Diagnostic et rénovation de charpente bois par artisan couvreur-charpentier depuis 2005. Traitement curatif insectes xylophages (capricorne, vrillette, termite) et champignons (mérule), remplacement de pièces, renforcement structurel. Décennale active.",
+          "Diagnostic et rénovation de charpente bois par artisan couvreur-charpentier depuis 2019. Traitement curatif insectes xylophages (capricorne, vrillette, termite) et champignons (mérule), remplacement de pièces, renforcement structurel. Décennale active.",
         shortTitle: 'Charpente',
 
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-charpentier, fondateur — atelier Mérignac',
-          bio: "La charpente est le squelette de votre toiture — un défaut structurel invisible depuis le sol peut fragiliser toute la couverture. Depuis 2005, je réalise diagnostic bois, traitement curatif et renforcement structurel sur Bordeaux Métropole. Sur le bâti ancien girondin (échoppes, maisons XIXe), je respecte les techniques traditionnelles (assemblages à tenon-mortaise, essences locales) plutôt que les fermettes modernes non compatibles.",
+          bio: "La charpente est le squelette de votre toiture — un défaut structurel invisible depuis le sol peut fragiliser toute la couverture. Depuis 2019, je réalise diagnostic bois, traitement curatif et renforcement structurel sur Bordeaux Métropole. Sur le bâti ancien girondin (échoppes, maisons XIXe), je respecte les techniques traditionnelles (assemblages à tenon-mortaise, essences locales) plutôt que les fermettes modernes non compatibles.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Diagnostic gratuit',

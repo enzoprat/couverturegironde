@@ -34,9 +34,9 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-            bio: "Les Chartrons concentrent un patrimoine d'exception : maisons d'armateurs XVIIIe, hôtels particuliers en ardoise, zinguerie patrimoniale soudée étain. Depuis 2005, je respecte les techniques traditionnelles et je constitue systématiquement les dossiers ABF (tout le quartier est classé). Sur zinc patrimonial, aucun mastic — soudure étain sur place uniquement.",
+            bio: "Les Chartrons concentrent un patrimoine d'exception : maisons d'armateurs XVIIIe, hôtels particuliers en ardoise, zinguerie patrimoniale soudée étain. Depuis 2019, je respecte les techniques traditionnelles et je constitue systématiquement les dossiers ABF (tout le quartier est classé). Sur zinc patrimonial, aucun mastic — soudure étain sur place uniquement.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Dossiers ABF pris en charge',
@@ -97,7 +97,7 @@ export default function Page() {
           'Saint-Rémi',
         ],
         heroSubtitle:
-          "Couvreur-zingueur aux Chartrons depuis 2005, intervention quotidienne sur les hôtels particuliers du quai des Chartrons, les échoppes de la rue Notre-Dame et les programmes neufs des Bassins à flot. Spécialiste ardoise naturelle, secteur ABF, intervention en 1h en urgence. Devis gratuit sous 24h.",
+          "Couvreur-zingueur aux Chartrons depuis 2019, intervention quotidienne sur les hôtels particuliers du quai des Chartrons, les échoppes de la rue Notre-Dame et les programmes neufs des Bassins à flot. Spécialiste ardoise naturelle, secteur ABF, intervention en 1h en urgence. Devis gratuit sous 24h.",
         contexteUrbain: (
           <>
             <p>
@@ -223,7 +223,7 @@ export default function Page() {
           {
             title: 'Expertise ardoise patrimoine',
             description:
-              "Hôtels particuliers en ardoise naturelle, pose au crochet cuivre, remplacement ponctuel sans casse. 20 ans de pratique sur les Chartrons.",
+              "Hôtels particuliers en ardoise naturelle, pose au crochet cuivre, remplacement ponctuel sans casse. Six ans de pratique sur les Chartrons.",
           },
           {
             title: 'Zinguerie patrimoniale et ABF',

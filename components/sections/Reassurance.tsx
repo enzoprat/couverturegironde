@@ -19,9 +19,9 @@ type ReassurancePoint = {
 const DEFAULT_POINTS: ReassurancePoint[] = [
   {
     icon: Award,
-    title: 'Artisan depuis 2005',
+    title: 'Artisan depuis 2019',
     description:
-      "20 ans d'expérience en couverture, zinguerie et entretien de toiture en Gironde. Une équipe stable, formée et qualifiée.",
+      "Six ans d'expérience en couverture, zinguerie et entretien de toiture en Gironde. Une équipe stable, formée et qualifiée.",
   },
   {
     icon: ShieldCheck,
@@ -72,7 +72,7 @@ type ReassuranceProps = {
 export function Reassurance({
   eyebrow = 'Pourquoi nous choisir',
   title = 'Une entreprise de couverture solide et locale',
-  intro = "Couverture Gironde, c'est l'engagement d'un artisan local depuis 2005 : qualité du travail, transparence des prix, et la garantie de parler directement aux personnes qui interviennent sur votre toiture.",
+  intro = "Couverture Gironde, c'est l'engagement d'un artisan local depuis 2019 : qualité du travail, transparence des prix, et la garantie de parler directement aux personnes qui interviennent sur votre toiture.",
   points = DEFAULT_POINTS,
 }: ReassuranceProps) {
   return (

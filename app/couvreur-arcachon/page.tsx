@@ -32,9 +32,9 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (60 km)',
-            bio: "Je couvre Arcachon et le Bassin depuis 2005 depuis mon atelier de Mérignac (60 km, 1h de route). Le Bassin est un DÉFI TECHNIQUE : air salin agressif (Le Pyla, Pereire, Moulleau), villas Belle Époque protégées (Ville d'Hiver), maisons ostréicoles patrimoniales. Je n'utilise QUE du zinc marine prépatiné anti-air-salin — un zinc standard s'oxyde en 5-10 ans en bord de mer. J'organise des journées d'intervention groupées Bassin pour maîtriser les frais de déplacement.",
+            bio: "Je couvre Arcachon et le Bassin depuis 2019, depuis mon atelier de Mérignac (60 km, 1h de route). Le Bassin est un DÉFI TECHNIQUE : air salin agressif (Le Pyla, Pereire, Moulleau), villas Belle Époque protégées (Ville d'Hiver), maisons ostréicoles patrimoniales. Je n'utilise QUE du zinc marine prépatiné anti-air-salin — un zinc standard s'oxyde en 5-10 ans en bord de mer. J'organise des journées d'intervention groupées Bassin pour maîtriser les frais de déplacement.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Zinc marine anti-air-salin',
@@ -58,13 +58,13 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur Arcachon & Bassin depuis 2005, atelier à Mérignac (60 km). Spécialiste zinc marine anti-air-salin sur villas Belle Époque (Ville d'Hiver), maisons ostréicoles, pavillons Pyla/Pereire/Moulleau. Journées groupées Bassin pour tarifs compétitifs.",
+            "Couvreur-zingueur Arcachon & Bassin depuis 2019, atelier à Mérignac (60 km). Spécialiste zinc marine anti-air-salin sur villas Belle Époque (Ville d'Hiver), maisons ostréicoles, pavillons Pyla/Pereire/Moulleau. Journées groupées Bassin pour tarifs compétitifs.",
         contexteLocal: (
           <>
             <p>
               Arcachon et le Bassin sont un territoire à part en Gironde,
               avec des contraintes climatiques et patrimoniales très
-              spécifiques. Couvreur-zingueur depuis 2005, nous intervenons
+              spécifiques. Couvreur-zingueur depuis 2019, nous intervenons
               sur la commune et le pourtour du Bassin comme sur l'ensemble
               de la{' '}
               <Link
@@ -163,7 +163,7 @@ export default function Page() {
           {
             title: 'Garantie décennale + RC active',
             description:
-              "20 ans d'exercice en Gironde, assurance décennale en cours, justificatifs fournis avec le devis. Protection 10 ans après réception.",
+              "Six ans d'exercice en Gironde, assurance décennale en cours, justificatifs fournis avec le devis. Protection 10 ans après réception.",
           },
         ],
         tarifsLines: [

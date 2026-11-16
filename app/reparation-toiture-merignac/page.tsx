@@ -29,14 +29,14 @@ export default function Page() {
             </>
           ),
           heroSubtitle:
-            "Réparation fuite toiture à Mérignac par artisan couvreur historique de la commune depuis 2005. Notre atelier est au 65 rue de Malbos : intervention 15-30 min en heures ouvrées. Tuiles cassées, faîtage, gouttières, abergements. Devis gratuit sous 24h.",
+            "Réparation fuite toiture à Mérignac par artisan couvreur installé dans la commune, atelier au 65 rue de Malbos. Notre atelier est au 65 rue de Malbos : intervention 15-30 min en heures ouvrées. Tuiles cassées, faîtage, gouttières, abergements. Devis gratuit sous 24h.",
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (commune atelier)',
-            bio: "Mérignac est ma commune d'atelier depuis 2005. Sur toute réparation urgente : intervention 15-30 min en heures ouvrées (Capeyron 10 min, Arlac 15 min, Bourranville 20 min). Aucune structure extérieure ne peut égaler ce délai. Pas de surcoût déplacement, tarifs identiques quel que soit le quartier merignacais.",
+            bio: "Mérignac est ma commune d'atelier depuis 2019. Sur toute réparation urgente : intervention 15-30 min en heures ouvrées (Capeyron 10 min, Arlac 15 min, Bourranville 20 min). Aucune structure extérieure ne peut égaler ce délai. Pas de surcoût déplacement, tarifs identiques quel que soit le quartier merignacais.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 15-30 min',
@@ -62,7 +62,7 @@ export default function Page() {
           <>
             <p>
               Mérignac est <strong>notre commune</strong>. Notre atelier est
-              au 65 rue de Malbos depuis 2005, ce qui nous permet une{' '}
+              au 65 rue de Malbos depuis 2019, ce qui nous permet une{' '}
               <strong>intervention en 15 à 30 minutes</strong> en heures
               ouvrées sur toute la commune — délai qu'aucune structure
               extérieure ne peut tenir. Cette proximité change tout en cas de
@@ -133,7 +133,7 @@ export default function Page() {
               "Photos, devis, attestation décennale : nous fournissons tout le dossier nécessaire à votre déclaration d'assurance en cas de sinistre couvert (tempête, chute d'arbre).",
           },
           {
-            title: 'Bouche-à-oreille merignacais depuis 2005',
+            title: 'Bouche-à-oreille merignacais depuis 2019',
             description:
               "5/5 sur 57 avis Google publics. Beaucoup de nos chantiers viennent de recommandations voisin-à-voisin sur Mérignac. C'est ce qui nous engage à ne jamais dévier.",
           },

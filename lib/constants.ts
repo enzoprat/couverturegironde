@@ -20,8 +20,14 @@ export const SITE = {
   url: 'https://www.couverturegironde.fr',
   locale: 'fr-FR',
   tagline:
-    'Couvreur-zingueur à Bordeaux et en Gironde depuis 2005. Démoussage, nettoyage, réparation, urgence 7j/7.',
-  foundingYear: 2005,
+    'Couvreur-zingueur à Bordeaux et en Gironde. Démoussage, nettoyage, réparation, urgence 7j/7.',
+  /**
+   * Année de création de l'entreprise, vérifiée au registre : 3 mai 2019
+   * (SIREN 850 503 509). Le site affichait « depuis 2019 » à 170 endroits,
+   * ce que le registre public contredit — et une page invitait même à
+   * « vérifier sur les registres ». Corrigé le 2026-11-16.
+   */
+  foundingYear: 2019,
 } as const;
 
 export const NAP = {
@@ -101,7 +107,8 @@ export const SOCIAL = {
 } as const;
 
 export const TRUST = {
-  experienceYears: 20, // depuis 2005
+  /** Dérivé de SITE.foundingYear pour ne plus jamais diverger du registre. */
+  experienceYears: new Date().getFullYear() - 2019,
   guaranteeYears: 10, // décennale
   googleRating: 5,
   // Vérifié sur fiche GBP réelle (2026-09-05) : 5,0 / 57 avis

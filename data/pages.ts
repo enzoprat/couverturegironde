@@ -22,7 +22,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Couvreur Bordeaux, Mérignac & Gironde · Couverture Gironde',
     seoDescription:
-      "Couvreur-zingueur à Bordeaux et en Gironde depuis 2005 · Démoussage, réparation, urgence fuite 7j/7 · Couverture Gironde, atelier Mérignac · 5/5 (57 avis).",
+      "Couvreur-zingueur à Bordeaux et en Gironde depuis 2019 · Démoussage, réparation, urgence fuite 7j/7 · Couverture Gironde, atelier Mérignac · 5/5 (57 avis).",
     visibleInNav: true,
     navOrder: 10,
     indexable: true,
@@ -40,7 +40,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Couvreur Bordeaux ★ 5/5, 57 avis ★ Devis 24h urgence 7j/7',
     seoDescription:
-      "★ Couvreur Bordeaux depuis 2005 · Liroy, artisan direct · 5/5 sur 57 avis Google · Démoussage, réparation, urgence 7j/7 · Devis 24h · Décennale.",
+      "★ Couvreur Bordeaux depuis 2019 · Liroy, artisan direct · 5/5 sur 57 avis Google · Démoussage, réparation, urgence 7j/7 · Devis 24h · Décennale.",
     // Les 4 pages quartier ont ville:'bordeaux' comme ce hub : aucune règle
     // automatique ne les relie. Sans ces liens, elles ne vivent que du footer.
     extraRelatedSlugs: [
@@ -299,7 +299,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Charpente Bordeaux · rénovation + traitement · Devis 24h',
     seoDescription:
-      "★ Charpentier Bordeaux · Diagnostic bois, traitement insectes/champignons, renforcement · Liroy artisan direct depuis 2005 · 5/5 (57 avis) · Décennale.",
+      "★ Charpentier Bordeaux · Diagnostic bois, traitement insectes/champignons, renforcement · Liroy artisan direct depuis 2019 · 5/5 (57 avis) · Décennale.",
     extraRelatedSlugs: ['guides/aides-renovation-toiture-2026'],
     visibleInNav: true,
     navCategory: 'urgence',
@@ -336,7 +336,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Aides toiture 2026 · MaPrimeRénov + éco-PTZ + CEE',
     seoDescription:
-      "★ Aides toiture 2026 · MaPrimeRénov' + éco-PTZ + TVA 5,5 % + CEE · Conditions, montants, démarches · Guide couvreur Gironde depuis 2005.",
+      "★ Aides toiture 2026 · MaPrimeRénov' + éco-PTZ + TVA 5,5 % + CEE · Conditions, montants, démarches · Guide couvreur Gironde depuis 2019.",
     extraRelatedSlugs: [
       'toiture-neuve-bordeaux',
       'charpente-bordeaux',
@@ -354,7 +354,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Quand démousser sa toiture en Gironde · Fréquence + signes',
     seoDescription:
-      "★ Quand démousser sa toiture en Gironde ? Fréquence recommandée, signes d'alerte, meilleur moment · Guide par Liroy Delsuc, couvreur depuis 2005.",
+      "★ Quand démousser sa toiture en Gironde ? Fréquence recommandée, signes d'alerte, meilleur moment · Guide par Liroy Delsuc, couvreur depuis 2019.",
     extraRelatedSlugs: [
       'nettoyage-toiture-bordeaux',
       'traitement-toiture-bordeaux',
@@ -374,7 +374,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Couvreur Mérignac ★ atelier rue de Malbos ★ 5/5',
     seoDescription:
-      "★ Couvreur Mérignac depuis 2005 · Liroy, artisan direct · atelier 65 rue de Malbos · Urgence 15-30 min · 5/5 sur 57 avis · Devis 24h.",
+      "★ Couvreur Mérignac depuis 2019 · Liroy, artisan direct · atelier 65 rue de Malbos · Urgence 15-30 min · 5/5 sur 57 avis · Devis 24h.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -387,7 +387,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Pessac',
     seoTitle: 'Couvreur Pessac ★ réparation fuite + démoussage ★ 5/5',
     seoDescription:
-      "★ Couvreur Pessac depuis 2005 · Réparation fuite, démoussage, zinguerie · Urgence 30-60 min · Liroy artisan direct · 5/5 (57 avis) · Devis 24h.",
+      "★ Couvreur Pessac depuis 2019 · Réparation fuite, démoussage, zinguerie · Urgence 30-60 min · Liroy artisan direct · 5/5 (57 avis) · Devis 24h.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -400,7 +400,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Talence',
     seoTitle: 'Couvreur Talence ★ réparation fuite + démoussage ★ 5/5',
     seoDescription:
-      "★ Couvreur Talence depuis 2005 · Échoppes tuile canal + maisons bourgeoises ardoise · Liroy artisan direct · 5/5 (57 avis) · Devis 24h.",
+      "★ Couvreur Talence depuis 2019 · Échoppes tuile canal + maisons bourgeoises ardoise · Liroy artisan direct · 5/5 (57 avis) · Devis 24h.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -413,7 +413,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Bègles',
     seoTitle: 'Couvreur Bègles ★ échoppes + ZAC récentes ★ 5/5',
     seoDescription:
-      "★ Couvreur Bègles depuis 2005 · Échoppes ouvrières + toits-terrasses ZAC · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
+      "★ Couvreur Bègles depuis 2019 · Échoppes ouvrières + toits-terrasses ZAC · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -427,7 +427,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       "Couvreur Villenave-d'Ornon ★ tuile mécanique 70-90 ★ 5/5",
     seoDescription:
-      "★ Couvreur Villenave-d'Ornon depuis 2005 · Pavillonnaire tuile mécanique 70-90 · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
+      "★ Couvreur Villenave-d'Ornon depuis 2019 · Pavillonnaire tuile mécanique 70-90 · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -441,7 +441,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Le Bouscat',
     seoTitle: 'Couvreur Le Bouscat ★ échoppes tuile canal ★ 5/5',
     seoDescription:
-      "★ Couvreur Le Bouscat depuis 2005 · Échoppes tuile canal + maisons de maître · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
+      "★ Couvreur Le Bouscat depuis 2019 · Échoppes tuile canal + maisons de maître · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -454,7 +454,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Gradignan',
     seoTitle: 'Couvreur Gradignan ★ pavillons boisés · hydrofuge ★ 5/5',
     seoDescription:
-      "★ Couvreur Gradignan depuis 2005 · Pavillons boisés · Démoussage + hydrofuge indispensable · Liroy artisan direct · 5/5 (57 avis) · Devis 24h.",
+      "★ Couvreur Gradignan depuis 2019 · Pavillons boisés · Démoussage + hydrofuge indispensable · Liroy artisan direct · 5/5 (57 avis) · Devis 24h.",
     visibleInFooter: true,
     footerSection: 'villes',
     // Googlebot a découvert cette page et a REFUSÉ de la crawler :
@@ -472,7 +472,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Eysines',
     seoTitle: 'Couvreur Eysines ★ atelier 4 km · urgence 15-30 min ★ 5/5',
     seoDescription:
-      "★ Couvreur Eysines depuis 2005 · Atelier voisin à 4 km · Urgence 15-30 min · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
+      "★ Couvreur Eysines depuis 2019 · Atelier voisin à 4 km · Urgence 15-30 min · Liroy artisan direct · 5/5 (57 avis) · Devis 24h · Décennale.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -485,7 +485,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Arcachon',
     seoTitle: 'Couvreur Arcachon Bassin ★ zinguerie marine ★ 5/5',
     seoDescription:
-      "★ Couvreur Arcachon depuis 2005 · Villas Ville d'Hiver, air salin, zinc marine · Liroy artisan direct · 5/5 (57 avis) · Décennale · Devis 24h.",
+      "★ Couvreur Arcachon depuis 2019 · Villas Ville d'Hiver, air salin, zinc marine · Liroy artisan direct · 5/5 (57 avis) · Décennale · Devis 24h.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -498,7 +498,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Libourne',
     seoTitle: 'Couvreur Libourne ★ tuile romane + Libournais ★ 5/5',
     seoDescription:
-      "★ Couvreur Libourne depuis 2005 · Bâti girondin pierre + tuile romane · Châteaux viticoles · Liroy artisan direct · 5/5 (57 avis) · Décennale.",
+      "★ Couvreur Libourne depuis 2019 · Bâti girondin pierre + tuile romane · Châteaux viticoles · Liroy artisan direct · 5/5 (57 avis) · Décennale.",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -569,7 +569,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Zinguerie Arcachon Bassin ★ zinc marine anti-air-salin',
     seoDescription:
-      "★ Zinguerie Arcachon & Bassin depuis 2005 ★ Zinc anti-air-salin, alliage marine ✓ Gouttières, noues, chéneaux ✓ Soudure étain ✓ 5/5 (57 avis) ✓ Devis 24h.",
+      "★ Zinguerie Arcachon & Bassin depuis 2019 ★ Zinc anti-air-salin, alliage marine ✓ Gouttières, noues, chéneaux ✓ Soudure étain ✓ 5/5 (57 avis) ✓ Devis 24h.",
     indexable: true,
     sitemapPriority: 0.8,
   },
@@ -583,7 +583,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Couvreur Cenon 33150 ★ rive droite ★ 5/5 · Devis 24h',
     seoDescription:
-      "★ Couvreur Cenon rive droite depuis 2005 ★ Coteaux Haut Cenon, plateau Palmer, Beauval-Loret ✓ Démoussage, réparation, zinguerie ✓ 5/5 (57 avis).",
+      "★ Couvreur Cenon rive droite depuis 2019 ★ Coteaux Haut Cenon, plateau Palmer, Beauval-Loret ✓ Démoussage, réparation, zinguerie ✓ 5/5 (57 avis).",
     visibleInFooter: true,
     footerSection: 'villes',
     indexable: true,
@@ -597,7 +597,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Bordeaux Centre',
     seoTitle: 'Couvreur Bordeaux Centre ★ échoppes + ABF ★ 5/5',
     seoDescription:
-      "★ Couvreur Bordeaux Centre depuis 2005 · Échoppes + UNESCO/ABF · Tuile canal + mortier chaux · Liroy artisan direct · 5/5 (57 avis) · Décennale.",
+      "★ Couvreur Bordeaux Centre depuis 2019 · Échoppes + UNESCO/ABF · Tuile canal + mortier chaux · Liroy artisan direct · 5/5 (57 avis) · Décennale.",
     extraRelatedSlugs: [
       'couvreur-bordeaux-chartrons',
       'couvreur-bordeaux-rive-droite',
@@ -621,7 +621,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Bordeaux Chartrons',
     seoTitle: 'Couvreur Bordeaux Chartrons ★ ardoise + ABF ★ 5/5',
     seoDescription:
-      "★ Couvreur Bordeaux Chartrons depuis 2005 ★ Ardoise, hôtels particuliers, quai des Chartrons, secteur ABF ✓ Démoussage, réparation ✓ 5/5 (57 avis).",
+      "★ Couvreur Bordeaux Chartrons depuis 2019 ★ Ardoise, hôtels particuliers, quai des Chartrons, secteur ABF ✓ Démoussage, réparation ✓ 5/5 (57 avis).",
     extraRelatedSlugs: [
       'couvreur-bordeaux-centre',
       'couvreur-bordeaux-rive-droite',
@@ -645,7 +645,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Bordeaux Rive Droite',
     seoTitle: 'Couvreur Bordeaux Rive Droite ★ Bastide + Brazza ★ 5/5',
     seoDescription:
-      "★ Couvreur Bordeaux Rive Droite depuis 2005 ★ Bastide, Brazza, Niel, Benauge ✓ Démoussage, réparation, zinguerie, urgence 7j/7 ✓ 5/5 (57 avis).",
+      "★ Couvreur Bordeaux Rive Droite depuis 2019 ★ Bastide, Brazza, Niel, Benauge ✓ Démoussage, réparation, zinguerie, urgence 7j/7 ✓ 5/5 (57 avis).",
     extraRelatedSlugs: [
       'couvreur-bordeaux-centre',
       'couvreur-bordeaux-chartrons',
@@ -664,7 +664,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Couvreur Bordeaux Lac',
     seoTitle: 'Couvreur Bordeaux Lac ★ Ginko + toits-terrasses ★ 5/5',
     seoDescription:
-      "★ Couvreur Bordeaux Lac depuis 2005 ★ Bassins à flot, Ginko, toits-terrasses copropriétés, étanchéité EPDM ✓ 5/5 (57 avis) ✓ Devis 24h ✓ Décennale.",
+      "★ Couvreur Bordeaux Lac depuis 2019 ★ Bassins à flot, Ginko, toits-terrasses copropriétés, étanchéité EPDM ✓ 5/5 (57 avis) ✓ Devis 24h ✓ Décennale.",
     extraRelatedSlugs: [
       'couvreur-bordeaux-centre',
       'couvreur-bordeaux-chartrons',
@@ -691,7 +691,7 @@ const STATIC_PAGES: PageEntry[] = [
     seoTitle:
       'Nettoyage toiture Pessac : démoussage + hydrofuge | 5/5 avis',
     seoDescription:
-      "Nettoyage toiture à Pessac par couvreur depuis 2005. Démoussage, haute pression maîtrisée, hydrofuge longue durée. Note 5/5 (57 avis). Devis gratuit 24h.",
+      "Nettoyage toiture à Pessac par couvreur depuis 2019. Démoussage, haute pression maîtrisée, hydrofuge longue durée. Note 5/5 (57 avis). Devis gratuit 24h.",
     indexable: true,
   },
 
@@ -703,7 +703,7 @@ const STATIC_PAGES: PageEntry[] = [
     title: 'Réalisations',
     seoTitle: 'Réalisations toiture Bordeaux Gironde · Avant/après',
     seoDescription:
-      "★ Nos chantiers Bordeaux Gironde · Démoussage, réparation, zinguerie · Photos avant/après · Détails par projet · Liroy Delsuc, couvreur depuis 2005.",
+      "★ Nos chantiers Bordeaux Gironde · Démoussage, réparation, zinguerie · Photos avant/après · Détails par projet · Liroy Delsuc, couvreur depuis 2019.",
     visibleInNav: true,
     navOrder: 60,
     visibleInFooter: true,
@@ -731,9 +731,9 @@ const STATIC_PAGES: PageEntry[] = [
     path: '/a-propos',
     type: 'institutional',
     title: 'À propos',
-    seoTitle: 'À propos · Liroy Delsuc, couvreur Bordeaux depuis 2005',
+    seoTitle: 'À propos · Liroy Delsuc, couvreur Bordeaux depuis 2019',
     seoDescription:
-      "Couverture Gironde, fondée par Liroy Delsuc en 2005 à Mérignac. 20 ans d'expérience, atelier rue de Malbos. 5/5 (57 avis) · Décennale active.",
+      "Couverture Gironde, fondée par Liroy Delsuc en 2019 à Mérignac. Six ans d'expérience, atelier rue de Malbos. 5/5 (57 avis) · Décennale active.",
     visibleInNav: true,
     navOrder: 70,
     visibleInFooter: true,

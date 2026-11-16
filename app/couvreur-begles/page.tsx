@@ -24,16 +24,16 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Bègles</span> depuis
-              2005 — échoppes ouvrières + toits-terrasses ZAC
+              2019 — échoppes ouvrières + toits-terrasses ZAC
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (11 km de Bègles)',
-            bio: "Je couvre Bègles depuis 2005 depuis mon atelier de Mérignac (11 km, 20 min). Bègles présente 2 typologies très distinctes : (1) les maisons ouvrières traditionnelles (Terres-Neuves, Birambits, Carle-Vernet) en tuile canal ou mécanique + zinguerie basique à moderniser, (2) les ZAC récentes (Mairie, Bègles Plage) avec toits-terrasses EPDM/SEL et zinguerie contemporaine. J'adapte techniques et matériaux à chaque cas.",
+            bio: "Je couvre Bègles depuis 2019, depuis mon atelier de Mérignac (11 km, 20 min). Bègles présente 2 typologies très distinctes : (1) les maisons ouvrières traditionnelles (Terres-Neuves, Birambits, Carle-Vernet) en tuile canal ou mécanique + zinguerie basique à moderniser, (2) les ZAC récentes (Mairie, Bègles Plage) avec toits-terrasses EPDM/SEL et zinguerie contemporaine. J'adapte techniques et matériaux à chaque cas.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 30-90 min',
@@ -57,7 +57,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur à Bègles depuis 2005, atelier à Mérignac (11 km). Spécialiste 2 typologies : échoppes ouvrières traditionnelles (Terres-Neuves, Birambits) et toits-terrasses ZAC récentes (EPDM, SEL). Intervention 30-90 min, décennale, 5/5 sur 57 avis Google.",
+            "Couvreur-zingueur à Bègles depuis 2019, atelier à Mérignac (11 km). Spécialiste 2 typologies : échoppes ouvrières traditionnelles (Terres-Neuves, Birambits) et toits-terrasses ZAC récentes (EPDM, SEL). Intervention 30-90 min, décennale, 5/5 sur 57 avis Google.",
         contexteLocal: (
           <>
             <p>
@@ -143,7 +143,7 @@ export default function Page() {
           {
             title: 'Garantie décennale + RC professionnelle',
             description:
-              "Assurance décennale active depuis 2005, attestations à jour fournies sur demande avec le devis.",
+              "Assurance décennale active depuis 2019, attestations à jour fournies sur demande avec le devis.",
           },
         ],
         tarifsLines: [
@@ -223,7 +223,7 @@ export default function Page() {
             question:
               "Avez-vous des références de chantiers à Bègles ?",
             answer:
-              "Oui, nous travaillons régulièrement sur Bègles depuis 2005. Sur demande, nous pouvons vous communiquer des références récentes (avec accord des clients) ou vous montrer des photos avant/après de chantiers similaires au vôtre.",
+              "Oui, nous travaillons régulièrement sur Bègles depuis 2019. Sur demande, nous pouvons vous communiquer des références récentes (avec accord des clients) ou vous montrer des photos avant/après de chantiers similaires au vôtre.",
           },
           {
             question:

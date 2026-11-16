@@ -29,14 +29,14 @@ export default function Page() {
             </>
           ),
           heroSubtitle:
-            "Nettoyage professionnel à Pessac par artisan couvreur depuis 2005, atelier Mérignac (7 km). Pression et buse adaptées au matériau (tuile canal 80-100 bars, ardoise 60-80 bars). Devis gratuit 24h, Liroy artisan direct, décennale.",
+            "Nettoyage professionnel à Pessac par artisan couvreur depuis 2019, atelier Mérignac (7 km). Pression et buse adaptées au matériau (tuile canal 80-100 bars, ardoise 60-80 bars). Devis gratuit 24h, Liroy artisan direct, décennale.",
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (7 km de Pessac)',
-            bio: "Je nettoie les toitures pessacaises depuis 2005. Pessac = couvert végétal exceptionnel (Bourgailh, secteur universitaire, jardins Saige) → mousses systématiques. Nettoyage seul insuffisant sur Pessac — combo nettoyage + démoussage + hydrofuge RECOMMANDÉ pour tenir 8-10 ans. Karcher grand public interdit sur nos chantiers : pression adaptée matériau uniquement.",
+            bio: "Je nettoie les toitures pessacaises depuis 2019. Pessac = couvert végétal exceptionnel (Bourgailh, secteur universitaire, jardins Saige) → mousses systématiques. Nettoyage seul insuffisant sur Pessac — combo nettoyage + démoussage + hydrofuge RECOMMANDÉ pour tenir 8-10 ans. Karcher grand public interdit sur nos chantiers : pression adaptée matériau uniquement.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Pression adaptée matériau',

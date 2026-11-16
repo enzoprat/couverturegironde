@@ -35,9 +35,9 @@ export default function Page() {
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "L'hydrofuge est LE traitement de protection le plus rentable sur toitures poreuses (tuile canal, tuile mécanique). Depuis 2005, je l'applique systématiquement après démoussage sur les toitures bordelaises exposées : sans lui, les mousses reviennent en 2-3 ans ; avec lui, l'intervention suivante peut attendre 8-10 ans. Je vous dis honnêtement quand c'est utile (poreux + versant nord + couvert végétal) et quand c'est superflu (ardoise récente ou tuile émaillée).",
+          bio: "L'hydrofuge est LE traitement de protection le plus rentable sur toitures poreuses (tuile canal, tuile mécanique). Depuis 2019, je l'applique systématiquement après démoussage sur les toitures bordelaises exposées : sans lui, les mousses reviennent en 2-3 ans ; avec lui, l'intervention suivante peut attendre 8-10 ans. Je vous dis honnêtement quand c'est utile (poreux + versant nord + couvert végétal) et quand c'est superflu (ardoise récente ou tuile émaillée).",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Garantie 10 ans',
             '5/5 sur 57 avis Google',
             'Anti-mousse rémanent',

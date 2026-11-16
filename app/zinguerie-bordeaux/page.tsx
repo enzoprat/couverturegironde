@@ -29,15 +29,15 @@ export default function Page() {
           </>
         ),
         heroSubtitle:
-          "Pose et rénovation de gouttières zinc, chéneaux, noues, descentes et capotages par artisan zingueur depuis 2005. Soudure étain sur place (durabilité 30-50 ans), dimensionnement adapté pluviométrie girondine 930 mm/an. Devis chiffré ligne par ligne sous 24h.",
+          "Pose et rénovation de gouttières zinc, chéneaux, noues, descentes et capotages par artisan zingueur depuis 2019. Soudure étain sur place (durabilité 30-50 ans), dimensionnement adapté pluviométrie girondine 930 mm/an. Devis chiffré ligne par ligne sous 24h.",
         shortTitle: 'Zinguerie',
 
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "Je fais de la zinguerie sur mesure depuis 2005. Nous préparons les pièces à l'atelier au 65 rue de Malbos (découpe, pliage) puis assurons la pose et la soudure à l'étain sur place — technique traditionnelle qui donne une durabilité de 30-50 ans sans reprise. Pas de mastic, pas de joints silicone qui se dégradent en 5-8 ans.",
+          bio: "Je fais de la zinguerie sur mesure depuis 2019. Nous préparons les pièces à l'atelier au 65 rue de Malbos (découpe, pliage) puis assurons la pose et la soudure à l'étain sur place — technique traditionnelle qui donne une durabilité de 30-50 ans sans reprise. Pas de mastic, pas de joints silicone qui se dégradent en 5-8 ans.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Soudure étain sur place',

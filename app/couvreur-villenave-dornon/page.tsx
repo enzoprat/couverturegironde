@@ -24,16 +24,16 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Villenave-d'Ornon</span>{' '}
-              depuis 2005 — pavillonnaire tuile mécanique 70-90
+              depuis 2019 — pavillonnaire tuile mécanique 70-90
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (13 km)',
-            bio: "Je couvre Villenave-d'Ornon depuis 2005 depuis mon atelier de Mérignac (13 km, 25 min). Villenave présente un pavillonnaire étendu tuile mécanique années 70-90 qui atteint sa fin de vie moyenne. Les tuiles mécaniques poreuses de cette époque + le couvert végétal dense (jardins, alignements) = mousses SYSTÉMATIQUES versants nord. Hydrofuge après démoussage vivement recommandé pour tenir 8-10 ans.",
+            bio: "Je couvre Villenave-d'Ornon depuis 2019, depuis mon atelier de Mérignac (13 km, 25 min). Villenave présente un pavillonnaire étendu tuile mécanique années 70-90 qui atteint sa fin de vie moyenne. Les tuiles mécaniques poreuses de cette époque + le couvert végétal dense (jardins, alignements) = mousses SYSTÉMATIQUES versants nord. Hydrofuge après démoussage vivement recommandé pour tenir 8-10 ans.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 45-75 min',
@@ -57,7 +57,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur à Villenave-d'Ornon depuis 2005, atelier à Mérignac (13 km). Spécialiste pavillonnaire tuile mécanique 70-90 : démoussage + hydrofuge fortement recommandé (mousses versants nord). Intervention 45-75 min, décennale, 5/5 sur 57 avis Google.",
+            "Couvreur-zingueur à Villenave-d'Ornon depuis 2019, atelier à Mérignac (13 km). Spécialiste pavillonnaire tuile mécanique 70-90 : démoussage + hydrofuge fortement recommandé (mousses versants nord). Intervention 45-75 min, décennale, 5/5 sur 57 avis Google.",
         contexteLocal: (
           <>
             <p>
@@ -105,7 +105,7 @@ export default function Page() {
               <strong>chantiers programmés</strong>, nous intervenons
               régulièrement sur la commune, la zone fait partie de notre
               périmètre habituel et nous y avons traité des dizaines de
-              toitures depuis 2005. Aucun surcoût de déplacement n'est
+              toitures depuis 2019. Aucun surcoût de déplacement n'est
               appliqué.
             </p>
             <p>
@@ -134,9 +134,9 @@ export default function Page() {
         ),
         raisonsLocales: [
           {
-            title: 'Présence régulière depuis 2005',
+            title: 'Présence régulière depuis 2019',
             description:
-              "Nous intervenons sur Villenave-d'Ornon depuis 20 ans. Dizaines de chantiers réalisés sur la commune. Nous connaissons les quartiers et leurs spécificités.",
+              "Nous intervenons sur Villenave-d'Ornon depuis 2019. Dizaines de chantiers réalisés sur la commune. Nous connaissons les quartiers et leurs spécificités.",
           },
           {
             title: 'Pas de surcoût kilométrique',
@@ -161,7 +161,7 @@ export default function Page() {
           {
             title: 'Devis sous 24h, garantie décennale',
             description:
-              "Réponse rapide, chiffrage transparent ligne par ligne. Travaux couverts par notre assurance décennale active depuis 2005.",
+              "Réponse rapide, chiffrage transparent ligne par ligne. Travaux couverts par notre assurance décennale active depuis 2019.",
           },
         ],
         tarifsLines: [
@@ -277,7 +277,7 @@ export default function Page() {
               question:
                 "Combien d'hydrofuges avez-vous appliqués sur Villenave ?",
               answer:
-                "Un couvreur qui travaille vraiment Villenave depuis plusieurs années a des dizaines de références de démoussages + hydrofuges sur les pavillons Villenavais. Nous en réalisons 15-25 par an sur la commune depuis 2005.",
+                "Un couvreur qui travaille vraiment Villenave depuis plusieurs années a des dizaines de références de démoussages + hydrofuges sur les pavillons Villenavais. Nous en réalisons 15-25 par an sur la commune depuis 2019.",
             },
             {
               question:

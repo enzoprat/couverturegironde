@@ -24,16 +24,16 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Libourne</span> depuis
-              2005 — tuile romane, bâti girondin + châteaux
+              2019 — tuile romane, bâti girondin + châteaux
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (45 km)',
-            bio: "Je couvre Libourne et le Libournais depuis 2005 depuis mon atelier de Mérignac (45 km, 45 min). Le Libournais concentre du bâti girondin traditionnel : maisons en PIERRE + tuile romane ou canal, échoppes libournaises XIXe, châteaux viticoles Saint-Émilion/Pomerol. Techniques traditionnelles (mortier chaux + tuile récupération) essentielles. J'organise des journées d'intervention groupées Libournais pour maîtriser les frais de déplacement.",
+            bio: "Je couvre Libourne et le Libournais depuis 2019, depuis mon atelier de Mérignac (45 km, 45 min). Le Libournais concentre du bâti girondin traditionnel : maisons en PIERRE + tuile romane ou canal, échoppes libournaises XIXe, châteaux viticoles Saint-Émilion/Pomerol. Techniques traditionnelles (mortier chaux + tuile récupération) essentielles. J'organise des journées d'intervention groupées Libournais pour maîtriser les frais de déplacement.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Tuile romane spécialiste',
@@ -57,7 +57,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur à Libourne depuis 2005, atelier à Mérignac (45 km). Spécialiste bâti girondin traditionnel : maisons pierre + tuile romane, échoppes libournaises, châteaux viticoles Saint-Émilion/Pomerol. Journées groupées Libournais. Devis 24h.",
+            "Couvreur-zingueur à Libourne depuis 2019, atelier à Mérignac (45 km). Spécialiste bâti girondin traditionnel : maisons pierre + tuile romane, échoppes libournaises, châteaux viticoles Saint-Émilion/Pomerol. Journées groupées Libournais. Devis 24h.",
         contexteLocal: (
           <>
             <p>
@@ -147,7 +147,7 @@ export default function Page() {
           {
             title: 'Garantie décennale + RC active',
             description:
-              "20 ans d'exercice en Gironde, assurance décennale en cours, justificatifs fournis. Protection 10 ans.",
+              "Six ans d'exercice en Gironde, assurance décennale en cours, justificatifs fournis. Protection 10 ans.",
           },
         ],
         tarifsLines: [

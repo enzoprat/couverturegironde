@@ -81,7 +81,7 @@ export function getPersonLiroySchema(): WithContext<Person> {
     familyName: 'Delsuc',
     jobTitle: 'Couvreur-zingueur, fondateur de Couverture Gironde',
     description:
-      "Artisan couvreur-zingueur à Bordeaux et en Gironde depuis 2005. Fondateur de Couverture Gironde, atelier au 65 rue de Malbos à Mérignac. 20 ans d'expérience sur le bâti bordelais.",
+      "Artisan couvreur-zingueur à Bordeaux et en Gironde depuis 2019. Fondateur de Couverture Gironde, atelier au 65 rue de Malbos à Mérignac. Six ans d'expérience sur le bâti bordelais.",
     worksFor: { '@id': `${SITE.url}/#organization` },
     knowsAbout: [
       'Couverture toiture',

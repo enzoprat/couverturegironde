@@ -29,15 +29,15 @@ export default function Page() {
           </>
         ),
         heroSubtitle:
-          "Tuiles cassées par le vent, faîtage disloqué, noue zinc percée, abergement de cheminée fuyard ? Diagnostic gratuit sur site sous 48h, devis chiffré ligne par ligne sous 24h, exécution en 1-3 semaines selon planning. Liroy, artisan couvreur direct depuis 2005, atelier au 65 rue de Malbos à Mérignac.",
+          "Tuiles cassées par le vent, faîtage disloqué, noue zinc percée, abergement de cheminée fuyard ? Diagnostic gratuit sur site sous 48h, devis chiffré ligne par ligne sous 24h, exécution en 1-3 semaines selon planning. Liroy, artisan couvreur direct depuis 2019, atelier au 65 rue de Malbos à Mérignac.",
         shortTitle: 'Réparation toiture',
 
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "Je fais des réparations de toiture depuis 2005 sur Bordeaux Métropole. Chaque diagnostic par mes soins, chaque devis rédigé personnellement, chaque chantier supervisé. Ma méthode : remonter à la cause profonde plutôt que boucher le symptôme visible. Une fuite déclarée à un endroit a souvent son origine à 2 mètres de là — c'est ce qui évite les reprises et les surcoûts.",
+          bio: "Je fais des réparations de toiture depuis 2019 sur Bordeaux Métropole. Chaque diagnostic par mes soins, chaque devis rédigé personnellement, chaque chantier supervisé. Ma méthode : remonter à la cause profonde plutôt que boucher le symptôme visible. Une fuite déclarée à un endroit a souvent son origine à 2 mètres de là — c'est ce qui évite les reprises et les surcoûts.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Diagnostic gratuit',

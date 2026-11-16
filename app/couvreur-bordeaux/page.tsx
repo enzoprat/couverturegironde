@@ -25,7 +25,7 @@ export default function Page() {
           <>
             Couvreur à{' '}
             <span className="text-[var(--color-terre)]">Bordeaux</span> depuis
-            2005 — artisan direct, sans sous-traitance
+            2019 — artisan direct, sans sous-traitance
           </>
         ),
         heroSubtitle:
@@ -38,9 +38,9 @@ export default function Page() {
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur de Couverture Gironde',
-          bio: "Artisan couvreur depuis 2005, formé à la tuile canal traditionnelle et à la zinguerie soudée étain. Atelier au 65 rue de Malbos à Mérignac. Chaque devis rédigé et signé par moi. Chaque chantier supervisé par moi. Aucune sous-traitance, jamais.",
+          bio: "Artisan couvreur depuis 2019, formé à la tuile canal traditionnelle et à la zinguerie soudée étain. Atelier au 65 rue de Malbos à Mérignac. Chaque devis rédigé et signé par moi. Chaque chantier supervisé par moi. Aucune sous-traitance, jamais.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Atelier Mérignac',
@@ -142,7 +142,7 @@ export default function Page() {
               "Tarifs 2026 affichés publiquement sur cette page (12-220 €/m² selon prestation). Aucune concurrence bordelaise ne le fait — vous savez à quoi vous attendre avant même de nous contacter.",
           },
           {
-            title: 'Atelier physique à Mérignac depuis 2005',
+            title: 'Atelier physique à Mérignac depuis 2019',
             description:
               "65 rue de Malbos. Vous pouvez passer voir le dépôt, vérifier notre présence. C'est un atelier de couvreur classique, pas un bureau de façade.",
           },
@@ -329,7 +329,7 @@ export default function Page() {
           codePostal: '33700',
           ville: 'Mérignac',
           intro:
-            "Notre siège et notre atelier sont physiquement au 65 rue de Malbos à Mérignac depuis 2005. À moins de 15 minutes de Bordeaux centre, Pessac, Talence, Bègles, Le Bouscat et Villenave-d'Ornon. Vous pouvez passer voir l'atelier : c'est un dépôt de couvreur classique, avec stock de tuiles, matériaux et outillage.",
+            "Notre siège et notre atelier sont physiquement au 65 rue de Malbos à Mérignac depuis 2019. À moins de 15 minutes de Bordeaux centre, Pessac, Talence, Bègles, Le Bouscat et Villenave-d'Ornon. Vous pouvez passer voir l'atelier : c'est un dépôt de couvreur classique, avec stock de tuiles, matériaux et outillage.",
           horaires: [
             { jours: 'Lundi – Vendredi', heures: '6h00 – 22h00' },
             { jours: 'Samedi – Dimanche', heures: 'Urgences 7j/7' },
@@ -342,7 +342,7 @@ export default function Page() {
 
         quartiersBordeaux: {
           intro:
-            "Nous intervenons sur l'ensemble des quartiers de Bordeaux et sa métropole. Chaque secteur a son bâti, ses contraintes urbanistiques et ses spécificités de toiture : nous les connaissons pour avoir réalisé des chantiers dans tous ces secteurs depuis 2005.",
+            "Nous intervenons sur l'ensemble des quartiers de Bordeaux et sa métropole. Chaque secteur a son bâti, ses contraintes urbanistiques et ses spécificités de toiture : nous les connaissons pour avoir réalisé des chantiers dans tous ces secteurs depuis 2019.",
           items: [
             {
               nom: 'Bordeaux Centre',
@@ -377,7 +377,7 @@ export default function Page() {
             {
               nom: 'Mérignac',
               description:
-                "Notre commune d\u2019atelier depuis 2005. Intervention urgence en 15-30 minutes, tarifs sans surcoût déplacement.",
+                "Notre commune d\u2019atelier depuis 2019. Intervention urgence en 15-30 minutes, tarifs sans surcoût déplacement.",
               href: '/couvreur-merignac',
             },
             {

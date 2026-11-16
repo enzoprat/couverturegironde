@@ -35,9 +35,9 @@ export default function Page() {
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "Les ornements sont l'âme d'une toiture patrimoniale. Depuis 2005, je restaure épis de faîtage, lambrequins zinc, girouettes cuivre sur le bâti girondin classé. Découpe et pliage à l'atelier de Mérignac pour respect strict des modèles d'origine. Sur bâti UNESCO Bordeaux Centre ou ABF (Chartrons, Bouscat), techniques et matériaux d'origine OBLIGATOIRES.",
+          bio: "Les ornements sont l'âme d'une toiture patrimoniale. Depuis 2019, je restaure épis de faîtage, lambrequins zinc, girouettes cuivre sur le bâti girondin classé. Découpe et pliage à l'atelier de Mérignac pour respect strict des modèles d'origine. Sur bâti UNESCO Bordeaux Centre ou ABF (Chartrons, Bouscat), techniques et matériaux d'origine OBLIGATOIRES.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Techniques traditionnelles',

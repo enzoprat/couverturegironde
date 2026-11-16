@@ -381,7 +381,7 @@ export default async function Page({ params }: PageProps) {
                 Liroy Delsuc
               </Link>
               , couvreur-zingueur, fondateur de Couverture Gironde. Atelier au{' '}
-              <strong>65 rue de Malbos à Mérignac depuis 2005</strong>. Chaque
+              <strong>65 rue de Malbos à Mérignac depuis 2019</strong>. Chaque
               chantier de {service?.name.toLowerCase() ?? 'toiture'}{' '}
               {toLocatif(realisation.villeName)} est diagnostiqué, chiffré et supervisé
               personnellement — aucune sous-traitance, décennale active, 5/5 sur

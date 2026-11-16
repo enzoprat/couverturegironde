@@ -35,9 +35,9 @@ export default function Page() {
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "Le capotage est un savoir-faire de zingueur pur. Depuis 2005, je réalise capotages rives + faîtages + abergements sur le bâti bordelais : découpe et pliage à l'atelier de Mérignac, pose et soudure ÉTAIN sur place. Pas de mastic, pas de joints silicone — ces techniques amateur tiennent 5-8 ans max en climat girondin. Un capotage zinc soudé étain tient 30-50 ans sans reprise.",
+          bio: "Le capotage est un savoir-faire de zingueur pur. Depuis 2019, je réalise capotages rives + faîtages + abergements sur le bâti bordelais : découpe et pliage à l'atelier de Mérignac, pose et soudure ÉTAIN sur place. Pas de mastic, pas de joints silicone — ces techniques amateur tiennent 5-8 ans max en climat girondin. Un capotage zinc soudé étain tient 30-50 ans sans reprise.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Soudure étain sur place',

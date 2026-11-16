@@ -19,7 +19,7 @@ export default function Page() {
           </>
         ),
         subtitle:
-          "Quelle saison, quelle fréquence pour démousser votre toiture à Bordeaux et en Gironde ? Signes d'alerte, calendrier idéal, conseils d'un couvreur local depuis 2005.",
+          "Quelle saison, quelle fréquence pour démousser votre toiture à Bordeaux et en Gironde ? Signes d'alerte, calendrier idéal, conseils d'un couvreur local depuis 2019.",
         datePublished: '2026-05-26',
         readingTimeMin: 7,
         sections: [
@@ -197,7 +197,7 @@ export default function Page() {
                   La fréquence dépend de plusieurs facteurs : exposition,
                   environnement, matériau et présence d'un traitement
                   hydrofuge antérieur. Voici notre grille de référence basée
-                  sur 20 ans de chantiers en Gironde.
+                  sur six ans de chantiers en Gironde.
                 </p>
                 <table>
                   <thead>

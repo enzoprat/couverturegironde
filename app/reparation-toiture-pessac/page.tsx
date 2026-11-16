@@ -32,8 +32,8 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (7 km de Pessac)',
-            bio: "Je répare les toitures pessacaises depuis 2005. Intervention 30-60 min en heures ouvrées depuis mon atelier Mérignac (7 km). Sur Pessac : tuiles cassées par branches sous couvert Bourgailh, faîtages fissurés bâti ancien centre, noues zinc percées échoppes. Dossier assurance constitué systématiquement.",
-            badges: ['Depuis 2005', 'Décennale active', '5/5 sur 57 avis Google', 'Urgence 30-60 min'],
+            bio: "Je répare les toitures pessacaises depuis 2019. Intervention 30-60 min en heures ouvrées depuis mon atelier Mérignac (7 km). Sur Pessac : tuiles cassées par branches sous couvert Bourgailh, faîtages fissurés bâti ancien centre, noues zinc percées échoppes. Dossier assurance constitué systématiquement.",
+            badges: ['Depuis 2019', 'Décennale active', '5/5 sur 57 avis Google', 'Urgence 30-60 min'],
           },
 
           atelier: {
@@ -49,7 +49,7 @@ export default function Page() {
             itineraireUrl: 'https://www.google.com/maps/dir//65+rue+de+Malbos,+33700+M%C3%A9rignac',
           },
         heroSubtitle:
-          "Réparation fuite toiture à Pessac par artisan couvreur depuis 2005. Intervention 30-60 min heures ouvrées depuis notre atelier de Mérignac (7 km). Tuiles cassées, faîtage disloqué, noue zinc percée, abergement cheminée. Devis gratuit sous 24h, garantie décennale.",
+          "Réparation fuite toiture à Pessac par artisan couvreur depuis 2019. Intervention 30-60 min heures ouvrées depuis notre atelier de Mérignac (7 km). Tuiles cassées, faîtage disloqué, noue zinc percée, abergement cheminée. Devis gratuit sous 24h, garantie décennale.",
         presentation: (
           <>
             <p>
@@ -60,7 +60,7 @@ export default function Page() {
               secteur universitaire) accélèrent la dégradation de l'isolant,
               du plâtre et de la charpente dès qu'une infiltration s'installe.
               Nous intervenons sur Pessac{' '}
-              <strong>chaque jour depuis 2005</strong>, ce qui garantit une
+              <strong>chaque jour depuis 2019</strong>, ce qui garantit une
               disponibilité rapide et une connaissance fine du bâti local.
             </p>
             <p>

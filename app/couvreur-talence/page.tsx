@@ -24,16 +24,16 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Talence</span> depuis
-              2005 — échoppes tuile canal + bâti bourgeois
+              2019 — échoppes tuile canal + bâti bourgeois
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (9 km de Talence)',
-            bio: "Je couvre Talence depuis 2005 depuis mon atelier de Mérignac (9 km, 20 min). Talence est un défi patrimonial : échoppes tuile canal XIXe centre, maisons bourgeoises Thouars/Peixotto en ardoise, faîtages scellés au mortier ciment ancien qui fissurent. Sur ce bâti, mortier chaux OBLIGATOIRE (jamais ciment) pour respecter le bâti. Contexte urbain dense = gestion voirie + riverains à informer, démarches PLU et parfois ABF. Je m'en occupe.",
+            bio: "Je couvre Talence depuis 2019, depuis mon atelier de Mérignac (9 km, 20 min). Talence est un défi patrimonial : échoppes tuile canal XIXe centre, maisons bourgeoises Thouars/Peixotto en ardoise, faîtages scellés au mortier ciment ancien qui fissurent. Sur ce bâti, mortier chaux OBLIGATOIRE (jamais ciment) pour respecter le bâti. Contexte urbain dense = gestion voirie + riverains à informer, démarches PLU et parfois ABF. Je m'en occupe.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Bâti patrimonial',
@@ -57,7 +57,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur à Talence depuis 2005, atelier à Mérignac (9 km). Spécialiste bâti patrimonial : échoppes tuile canal XIXe, maisons bourgeoises Thouars/Peixotto ardoise, mortier chaux compatible bâti ancien. Intervention 30-60 min, décennale, 5/5 sur 57 avis Google.",
+            "Couvreur-zingueur à Talence depuis 2019, atelier à Mérignac (9 km). Spécialiste bâti patrimonial : échoppes tuile canal XIXe, maisons bourgeoises Thouars/Peixotto ardoise, mortier chaux compatible bâti ancien. Intervention 30-60 min, décennale, 5/5 sur 57 avis Google.",
         contexteLocal: (
           <>
             <p>

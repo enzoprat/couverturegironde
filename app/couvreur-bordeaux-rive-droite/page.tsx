@@ -32,9 +32,9 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-            bio: "La Rive Droite bordelaise concentre 2 typologies distinctes : (1) bâti ancien Bastide/Benauge/Queyries en tuile canal + zinguerie traditionnelle, (2) ZAC récentes Brazza/Bastide Niel avec toits-terrasses EPDM et architectures contemporaines. Depuis 2005, je maîtrise les 2 techniques. Traversée du Pont d'Aquitaine depuis Mérignac : 30-45 min en heures ouvrées.",
+            bio: "La Rive Droite bordelaise concentre 2 typologies distinctes : (1) bâti ancien Bastide/Benauge/Queyries en tuile canal + zinguerie traditionnelle, (2) ZAC récentes Brazza/Bastide Niel avec toits-terrasses EPDM et architectures contemporaines. Depuis 2019, je maîtrise les 2 techniques. Traversée du Pont d'Aquitaine depuis Mérignac : 30-45 min en heures ouvrées.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 30-45 min',
@@ -97,7 +97,7 @@ export default function Page() {
           'Avenue Thiers',
         ],
         heroSubtitle:
-          "Couvreur-zingueur sur la Rive Droite de Bordeaux depuis 2005, intervention quotidienne sur les pavillons de la Bastide, les programmes neufs de Brazza et Niel, et les copropriétés de Benauge. Démoussage, réparation, urgence fuite 7j/7. Atelier accessible à 10 km, devis gratuit sous 24h.",
+          "Couvreur-zingueur sur la Rive Droite de Bordeaux depuis 2019, intervention quotidienne sur les pavillons de la Bastide, les programmes neufs de Brazza et Niel, et les copropriétés de Benauge. Démoussage, réparation, urgence fuite 7j/7. Atelier accessible à 10 km, devis gratuit sous 24h.",
         contexteUrbain: (
           <>
             <p>

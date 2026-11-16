@@ -48,9 +48,9 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-            bio: "Bordeaux Centre est le quartier le plus EXIGEANT en couverture : secteur UNESCO/ABF sur tout le périmètre, échoppes XIXe en tuile canal traditionnelle, hôtels particuliers ardoise. Depuis 2005, je respecte techniques traditionnelles (mortier chaux, tuile récupération) et je constitue systématiquement les dossiers ABF. Le ciment moderne = interdit sur ce bâti.",
+            bio: "Bordeaux Centre est le quartier le plus EXIGEANT en couverture : secteur UNESCO/ABF sur tout le périmètre, échoppes XIXe en tuile canal traditionnelle, hôtels particuliers ardoise. Depuis 2019, je respecte techniques traditionnelles (mortier chaux, tuile récupération) et je constitue systématiquement les dossiers ABF. Le ciment moderne = interdit sur ce bâti.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Dossiers ABF pris en charge',
@@ -98,7 +98,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur à Bordeaux Centre depuis 2005. Spécialiste des échoppes bordelaises + hôtels particuliers + bâti UNESCO/ABF classé. Mortier chaux obligatoire. Démarches ABF prises en charge. Atelier à Mérignac (8 km, 15-30 min). Devis gratuit sous 24h, Liroy artisan direct.",
+            "Couvreur-zingueur à Bordeaux Centre depuis 2019. Spécialiste des échoppes bordelaises + hôtels particuliers + bâti UNESCO/ABF classé. Mortier chaux obligatoire. Démarches ABF prises en charge. Atelier à Mérignac (8 km, 15-30 min). Devis gratuit sous 24h, Liroy artisan direct.",
         contexteUrbain: (
           <>
             <p>
@@ -220,7 +220,7 @@ export default function Page() {
           {
             title: 'Expertise UNESCO et avis ABF',
             description:
-              "20 ans d'intervention sur le centre Bordeaux classé. Nous gérons les démarches ABF dans le cadre de nos prestations, sans surcoût administratif.",
+              "Six ans d'intervention sur le centre Bordeaux classé. Nous gérons les démarches ABF dans le cadre de nos prestations, sans surcoût administratif.",
           },
           {
             title: 'Mortier chaux pour bâti ancien',

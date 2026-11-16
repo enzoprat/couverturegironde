@@ -35,9 +35,9 @@ export default function Page() {
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "Le faîtage est le POINT LE PLUS EXPOSÉ de la toiture — vents dominants d'ouest, ruissellement, écarts thermiques. Depuis 2005, je reprends les faîtages bordelais dans les règles : sur bâti ancien (échoppes XIXe), mortier de CHAUX obligatoire pour respect matériau. Sur bâti récent, closoir ventilé à sec (durabilité 25-30 ans + ventilation naturelle). Jamais de mortier ciment sur tuile ancienne — c'est le principal défaut du bâti bordelais que je répare.",
+          bio: "Le faîtage est le POINT LE PLUS EXPOSÉ de la toiture — vents dominants d'ouest, ruissellement, écarts thermiques. Depuis 2019, je reprends les faîtages bordelais dans les règles : sur bâti ancien (échoppes XIXe), mortier de CHAUX obligatoire pour respect matériau. Sur bâti récent, closoir ventilé à sec (durabilité 25-30 ans + ventilation naturelle). Jamais de mortier ciment sur tuile ancienne — c'est le principal défaut du bâti bordelais que je répare.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'DTU 40.211',

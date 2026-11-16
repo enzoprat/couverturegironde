@@ -35,9 +35,9 @@ export default function Page() {
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "Depuis 2005, je fais du traitement de toiture sur Bordeaux Métropole. Ma priorité : vous dire HONNÊTEMENT si vous avez besoin d'un nettoyage seul (12-20 €/m²), d'un démoussage (12-18 €/m²), d'un combo démoussage + hydrofuge (18-27 €/m²), ou d'un traitement complet (25-38 €/m²). Nous refusons régulièrement des chantiers quand le traitement demandé serait prématuré — la crédibilité se construit sur ce qu'on NE vend pas.",
+          bio: "Depuis 2019, je fais du traitement de toiture sur Bordeaux Métropole. Ma priorité : vous dire HONNÊTEMENT si vous avez besoin d'un nettoyage seul (12-20 €/m²), d'un démoussage (12-18 €/m²), d'un combo démoussage + hydrofuge (18-27 €/m²), ou d'un traitement complet (25-38 €/m²). Nous refusons régulièrement des chantiers quand le traitement demandé serait prématuré — la crédibilité se construit sur ce qu'on NE vend pas.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Diagnostic honnête',
@@ -368,7 +368,7 @@ export default function Page() {
             question:
               "Refusez-vous vraiment des chantiers de traitement ?",
             answer:
-              "Oui, régulièrement. Nous refusons : (1) hydrofuge sur ardoise récente <15 ans (peu poreuse, pas d'utilité), (2) démoussage sur toiture <10 ans en excellent état (prématuré, revenir dans 5 ans), (3) traitement sur toiture qui présente des défauts structurels préalables (tuiles cassées à remplacer d'abord, faîtage disloqué à reprendre). Un traitement inutile est de l'argent gaspillé. Cette honnêteté est notre signature depuis 2005.",
+              "Oui, régulièrement. Nous refusons : (1) hydrofuge sur ardoise récente <15 ans (peu poreuse, pas d'utilité), (2) démoussage sur toiture <10 ans en excellent état (prématuré, revenir dans 5 ans), (3) traitement sur toiture qui présente des défauts structurels préalables (tuiles cassées à remplacer d'abord, faîtage disloqué à reprendre). Un traitement inutile est de l'argent gaspillé. Cette honnêteté est notre signature depuis 2019.",
           },
           {
             question:
@@ -386,7 +386,7 @@ export default function Page() {
             question:
               "Le produit anti-mousse est-il dangereux pour mon jardin ?",
             answer:
-              "Nous utilisons des produits professionnels rémanents autorisés en couverture, biodégradables sous 48-72h. Nous bâchons systématiquement les évacuations sensibles, protégeons les descentes d'eau pluviale qui vont au récupérateur ou au potager. Aucun cas de dégât sur végétation ou nappe phréatique remonté depuis 20 ans d'exercice.",
+              "Nous utilisons des produits professionnels rémanents autorisés en couverture, biodégradables sous 48-72h. Nous bâchons systématiquement les évacuations sensibles, protégeons les descentes d'eau pluviale qui vont au récupérateur ou au potager. Aucun cas de dégât sur végétation ou nappe phréatique remonté depuis six ans d'exercice.",
           },
           {
             question:

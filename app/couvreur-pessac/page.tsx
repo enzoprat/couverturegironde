@@ -24,16 +24,16 @@ export default function Page() {
             <>
               Couvreur à{' '}
               <span className="text-[var(--color-terre)]">Pessac</span> depuis
-              2005 — intervention 30-60 min depuis Mérignac
+              2019 — intervention 30-60 min depuis Mérignac
             </>
           ),
 
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac (7 km de Pessac)',
-            bio: "Je couvre Pessac quotidiennement depuis 2005 depuis mon atelier de Mérignac (7 km, 15 min via A630). Je connais bien les 3 typologies pessacaises : les copropriétés universitaires (Saige, Alouette) qui demandent format syndic + attestations, les pavillons Cap-de-Bos/Toctoucau sous couvert végétal dense (hydrofuge INDISPENSABLE), et le bâti bourgeois du centre (tuile canal traditionnelle + ardoise). Chaque devis rédigé et signé par moi, aucune sous-traitance.",
+            bio: "Je couvre Pessac quotidiennement depuis 2019, depuis mon atelier de Mérignac (7 km, 15 min via A630). Je connais bien les 3 typologies pessacaises : les copropriétés universitaires (Saige, Alouette) qui demandent format syndic + attestations, les pavillons Cap-de-Bos/Toctoucau sous couvert végétal dense (hydrofuge INDISPENSABLE), et le bâti bourgeois du centre (tuile canal traditionnelle + ardoise). Chaque devis rédigé et signé par moi, aucune sous-traitance.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Urgence 30-60 min (ouvré)',
@@ -57,7 +57,7 @@ export default function Page() {
           },
 
           heroSubtitle:
-            "Couvreur-zingueur à Pessac depuis 2005, atelier à Mérignac (7 km). Intervention 30-60 min en heures ouvrées sur toutes les toitures pessacaises : centre bourgeois, Saige, Cap-de-Bos, Toctoucau, Alouette. Démoussage, hydrofuge, réparation, zinguerie. Devis 24h, décennale, 5/5 sur 57 avis Google.",
+            "Couvreur-zingueur à Pessac depuis 2019, atelier à Mérignac (7 km). Intervention 30-60 min en heures ouvrées sur toutes les toitures pessacaises : centre bourgeois, Saige, Cap-de-Bos, Toctoucau, Alouette. Démoussage, hydrofuge, réparation, zinguerie. Devis 24h, décennale, 5/5 sur 57 avis Google.",
         contexteLocal: (
           <>
             <p>
@@ -141,9 +141,9 @@ export default function Page() {
               "Vous nous contactez, nous étudions votre demande et vous répondons sous 24h ouvrées avec un devis détaillé ligne par ligne.",
           },
           {
-            title: 'Garantie décennale active depuis 2005',
+            title: 'Garantie décennale active depuis 2019',
             description:
-              "20 ans d'exercice à Bordeaux Métropole, assurance décennale en cours de validité, justificatifs fournis sur demande avec le devis.",
+              "Six ans d'exercice à Bordeaux Métropole, assurance décennale en cours de validité, justificatifs fournis sur demande avec le devis.",
           },
         ],
         tarifsLines: [

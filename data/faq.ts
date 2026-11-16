@@ -257,12 +257,12 @@ export const FAQ_APROPOS: FAQItem[] = [
   {
     question: 'Qui est Liroy Delsuc ?',
     answer:
-      "Liroy Delsuc est l'artisan-couvreur fondateur de Couverture Gironde, entreprise basée à Mérignac (33700) depuis 2005. Couvreur-zingueur de formation, il dirige et exécute personnellement chaque chantier, sans sous-traitance. Il est joignable directement au 07 68 69 78 48.",
+      "Liroy Delsuc est l'artisan-couvreur fondateur de Couverture Gironde, entreprise basée à Mérignac (33700) depuis 2019. Couvreur-zingueur de formation, il dirige et exécute personnellement chaque chantier, sans sous-traitance. Il est joignable directement au 07 68 69 78 48.",
   },
   {
     question: 'Depuis combien d\'années êtes-vous couvreur en Gironde ?',
     answer:
-      "Couverture Gironde est active à Mérignac depuis 2005, soit 20 ans d'exercice continu sur Bordeaux Métropole et le département de la Gironde. Nous totalisons plusieurs centaines de chantiers de toiture livrés et une note de 5/5 sur 57 avis Google.",
+      "Couverture Gironde est active à Mérignac depuis 2019, soit plus de six ans d'exercice continu sur Bordeaux Métropole et le département de la Gironde. Nous totalisons plusieurs centaines de chantiers de toiture livrés et une note de 5/5 sur 57 avis Google.",
   },
   {
     question: 'Où est situé votre atelier ?',
@@ -308,7 +308,7 @@ export const FAQ_TRAITEMENT: FAQItem[] = [
   {
     question: "Un traitement chimique est-il dangereux pour le jardin ?",
     answer:
-      "Nous utilisons des produits professionnels rémanents autorisés en couverture, biodégradables sous 48-72h. Nous bâchons systématiquement les évacuations sensibles, protégeons les descentes d'eau pluviale qui vont au potager ou au récupérateur, et redirigeons les ruissellements. Aucun cas de dégât sur végétation ou nappe phréatique n'est remonté depuis 20 ans d'exercice. Les précautions d'usage sont documentées dans notre devis.",
+      "Nous utilisons des produits professionnels rémanents autorisés en couverture, biodégradables sous 48-72h. Nous bâchons systématiquement les évacuations sensibles, protégeons les descentes d'eau pluviale qui vont au potager ou au récupérateur, et redirigeons les ruissellements. Aucun cas de dégât sur végétation ou nappe phréatique n'est remonté depuis six ans d'exercice. Les précautions d'usage sont documentées dans notre devis.",
   },
   {
     question: "Combien coûte un traitement de toiture complet à Bordeaux ?",

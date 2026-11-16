@@ -29,7 +29,7 @@ export default function Page() {
             </>
           ),
           heroSubtitle:
-            "Fuite d'eau qui coule, tuiles arrachées par le vent, dégât après tempête ? Appelez directement au 07 68 69 78 48. Mise hors d'eau chiffrée 250-550 €, dossier assurance constitué systématiquement, artisan mérignacais direct depuis 2005.",
+            "Fuite d'eau qui coule, tuiles arrachées par le vent, dégât après tempête ? Appelez directement au 07 68 69 78 48. Mise hors d'eau chiffrée 250-550 €, dossier assurance constitué systématiquement, artisan mérignacais direct depuis 2019.",
           shortTitle: 'Urgence fuite',
 
           // ————————————————————————————————————————————————
@@ -42,7 +42,7 @@ export default function Page() {
             badges: [
               'Décennale active',
               '5/5 sur 57 avis Google',
-              'Depuis 2005',
+              'Depuis 2019',
               'Atelier Mérignac',
             ],
           },

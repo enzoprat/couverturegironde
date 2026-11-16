@@ -29,15 +29,15 @@ export default function Page() {
           </>
         ),
         heroSubtitle:
-          "Pose et remplacement de fenêtres de toit Velux par artisan couvreur depuis 2005. Étanchéité garantie, conseil sur le modèle adapté, dimensionnement et orientation optimisés. Devis gratuit sous 24h.",
+          "Pose et remplacement de fenêtres de toit Velux par artisan couvreur depuis 2019. Étanchéité garantie, conseil sur le modèle adapté, dimensionnement et orientation optimisés. Devis gratuit sous 24h.",
         shortTitle: 'Installation Velux',
 
         authorBlock: {
           name: 'Liroy Delsuc',
           role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-          bio: "Je pose des Velux depuis 2005. L'installation d'une fenêtre de toit combine menuiserie, couverture et étanchéité — c'est un métier de couvreur, pas de menuisier généraliste. Un raccord d'étanchéité mal exécuté = infiltrations 2-3 ans plus tard. J'utilise systématiquement les kits Velux d'origine adaptés au matériau de votre toiture (EDW tuile, EDN ardoise, EDM plat) pour préserver la garantie constructeur.",
+          bio: "Je pose des Velux depuis 2019. L'installation d'une fenêtre de toit combine menuiserie, couverture et étanchéité — c'est un métier de couvreur, pas de menuisier généraliste. Un raccord d'étanchéité mal exécuté = infiltrations 2-3 ans plus tard. J'utilise systématiquement les kits Velux d'origine adaptés au matériau de votre toiture (EDW tuile, EDN ardoise, EDM plat) pour préserver la garantie constructeur.",
           badges: [
-            'Depuis 2005',
+            'Depuis 2019',
             'Décennale active',
             '5/5 sur 57 avis Google',
             'Kits Velux d\u2019origine',
@@ -115,7 +115,7 @@ export default function Page() {
           {
             title: 'Couvreur, pas menuisier généraliste',
             description:
-              "L'étanchéité du raccord à la couverture demande un savoir-faire de couvreur. C'est notre métier de base depuis 2005, pas un complément.",
+              "L'étanchéité du raccord à la couverture demande un savoir-faire de couvreur. C'est notre métier de base depuis 2019, pas un complément.",
           },
           {
             title: 'Kits Velux d\u2019origine systématiques',

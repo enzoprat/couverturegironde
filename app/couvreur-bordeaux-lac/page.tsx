@@ -34,9 +34,9 @@ export default function Page() {
           authorBlock: {
             name: 'Liroy Delsuc',
             role: 'Couvreur-zingueur, fondateur — atelier Mérignac',
-            bio: "Bordeaux Lac (Ginko, Bassins à flot, Parc Floral) = quartier récent avec architecture contemporaine dominante : toits-terrasses EPDM/SEL sur copropriétés, zinguerie à joint debout sur programmes neufs, ossature bois + bac acier sur logements sociaux. Techniques différentes du bâti ancien. Depuis 2005, j'ai suivi la croissance de ce quartier et j'y interviens régulièrement.",
+            bio: "Bordeaux Lac (Ginko, Bassins à flot, Parc Floral) = quartier récent avec architecture contemporaine dominante : toits-terrasses EPDM/SEL sur copropriétés, zinguerie à joint debout sur programmes neufs, ossature bois + bac acier sur logements sociaux. Techniques différentes du bâti ancien. Depuis 2019, j'ai suivi la croissance de ce quartier et j'y interviens régulièrement.",
             badges: [
-              'Depuis 2005',
+              'Depuis 2019',
               'Décennale active',
               '5/5 sur 57 avis Google',
               'Étanchéité EPDM/SEL',
@@ -98,7 +98,7 @@ export default function Page() {
           'Bordeaux Métropole Aréna',
         ],
         heroSubtitle:
-          "Couvreur-zingueur à Bordeaux Lac depuis 2005, spécialiste des toits-terrasses des programmes neufs Ginko, Bassins à flot et Lac Nord. Étanchéité EPDM, bitume modifié, isolation toit-terrasse, copropriétés. Devis gratuit sous 24h, garantie décennale.",
+          "Couvreur-zingueur à Bordeaux Lac depuis 2019, spécialiste des toits-terrasses des programmes neufs Ginko, Bassins à flot et Lac Nord. Étanchéité EPDM, bitume modifié, isolation toit-terrasse, copropriétés. Devis gratuit sous 24h, garantie décennale.",
         contexteUrbain: (
           <>
             <p>
