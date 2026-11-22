@@ -1,5 +1,5 @@
-query,page,impressions,clics,position,clics_potentiels
-couverture gironde,/,55,7,6,0
-couvreur,/,42,0,7.8,0
-pose couverture gironde,/,34,0,10.2,0
-service couverture gironde,/,32,0,8.2,0
+query,impressions,clics,position
+couverture gironde,56,5,6.4
+couvreur,46,0,6.7
+pose couverture gironde,31,0,11.4
+service couverture gironde,32,0,10.4
