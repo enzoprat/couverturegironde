@@ -9,14 +9,12 @@ export const SITE = {
   /** Nom commercial affiché. Pour la raison sociale au sens juridique (EI), voir LEGAL. */
   legalName: 'Couverture Gironde',
   /**
-   * Nom exact de la fiche Google Business Profile.
-   * Diverge volontairement de la marque : Google impose les nom et prénom de
-   * la personne physique pour valider les Local Services Ads d'un entrepreneur
-   * individuel. On ne renomme PAS le site (le domaine et la requête de marque
-   * « couverture gironde » sont les seuls actifs organiques qui convertissent) :
-   * les deux entités sont reliées via schema.org (alternateName + sameAs).
+   * Nom exact de la fiche Google Business Profile, renommée par le propriétaire
+   * (constaté le 2026-12-17 ; auparavant « Liroy Delsuc » suivi du métier).
+   * Doit rester identique à la fiche : schema.org l'utilise (alternateName +
+   * sameAs) pour relier la marque du site et la fiche.
    */
-  gbpName: 'Liroy Delsuc Couvreur Bordeaux',
+  gbpName: 'Couverture Gironde Couvreur Bordeaux',
   url: 'https://www.couverturegironde.fr',
   locale: 'fr-FR',
   tagline:
@@ -52,8 +50,7 @@ export const NAP = {
 /**
  * Identité juridique de l'exploitant.
  * « Couverture Gironde » est le nom commercial ; l'entité juridique est
- * l'entrepreneur individuel Liroy Delsuc. C'est ce nom qui figure sur la
- * fiche Google Business Profile et sur la validation Local Services Ads.
+ * l'entrepreneur individuel Liroy Delsuc.
  */
 export const LEGAL: {
   operatorName: string;
@@ -94,7 +91,7 @@ export const SOCIAL = {
   google: 'https://share.google/RlXzdyVol8f1t6nKO',
   // URL canonique Maps de la fiche (CID). Forme stable et résolvable par
   // Google — c'est celle qu'on met en `sameAs` pour lier l'entité du site
-  // (« Couverture Gironde ») à la fiche (« Liroy Delsuc Couvreur Bordeaux »).
+  // (« Couverture Gironde ») à la fiche (« Couverture Gironde Couvreur Bordeaux »).
   googleMaps: 'https://www.google.com/maps?cid=15353739773009340295',
   // Deep-link "écrire un avis" — ouvre directement la fenêtre de rédaction
   // d'avis Google. À utiliser en CTA de sollicitation d'avis.

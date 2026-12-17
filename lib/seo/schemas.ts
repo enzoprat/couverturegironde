@@ -34,8 +34,8 @@ export function getOrganizationSchema(): WithContext<Organization> {
     '@type': 'Organization',
     '@id': `${SITE.url}/#organization`,
     name: SITE.name,
-    // Lie la marque du site au nom de la fiche GBP (imposé par la validation
-    // LSA pour un EI). Sans ça, Google voit deux entités distinctes.
+    // Lie la marque du site au nom exact de la fiche GBP. Sans ça,
+    // Google voit deux entités distinctes.
     alternateName: SITE.gbpName,
     legalName: LEGAL.operatorName,
     sameAs: [SOCIAL.googleMaps],
@@ -127,8 +127,7 @@ export function getLocalBusinessSchema(): WithContext<LocalBusiness> {
     '@type': 'RoofingContractor',
     '@id': `${SITE.url}/#localbusiness`,
     name: SITE.name,
-    // Réconciliation d'entité site ↔ fiche GBP : la fiche porte le nom de
-    // l'entrepreneur individuel (contrainte de validation Local Services Ads).
+    // Réconciliation d'entité site ↔ fiche GBP : nom exact de la fiche.
     alternateName: SITE.gbpName,
     legalName: LEGAL.operatorName,
     sameAs: [SOCIAL.googleMaps],
