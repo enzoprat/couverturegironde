@@ -13,7 +13,7 @@ const ContentSecurityPolicy = [
   // Sans cette entrée, le fetch cross-origin est bloqué → "Load failed".
   "connect-src 'self' https://api.web3forms.com",
   // www.google.com/maps/embed : carte de la fiche Google Business Profile
-  // intégrée dans le footer sitewide. Sans frame-src, default-src 'self'
+  // chargée au clic (CarteGoogle). Sans frame-src, default-src 'self'
   // bloque l'iframe.
   "frame-src https://www.google.com",
   "frame-ancestors 'self'",

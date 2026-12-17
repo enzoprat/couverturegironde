@@ -17,6 +17,7 @@ import { AvisGoogle } from '@/components/sections/AvisGoogle';
 import { RealisationsCarousel } from '@/components/sections/RealisationsCarousel';
 import { FAQ } from '@/components/sections/FAQ';
 import { CTAFinal } from '@/components/sections/CTAFinal';
+import { CarteGoogle } from '@/components/ui/CarteGoogle';
 import { Container } from '@/components/ui/Container';
 import { Eyebrow } from '@/components/ui/Eyebrow';
 import { Button } from '@/components/ui/Button';
@@ -376,13 +377,10 @@ export function QuartierBordeauxPageLayout({ content }: { content: QuartierConte
               </div>
               {content.atelier.mapEmbedUrl && (
                 <div className="lg:col-span-3 relative rounded-[var(--radius-lg)] overflow-hidden border border-[var(--color-border)] min-h-[300px]">
-                  <iframe
+                  <CarteGoogle
                     src={content.atelier.mapEmbedUrl}
-                    className="w-full h-full min-h-[300px]"
-                    style={{ border: 0 }}
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
                     title={`Localisation atelier ${content.atelier.ville}`}
+                    className="h-full min-h-[300px]"
                   />
                 </div>
               )}

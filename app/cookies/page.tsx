@@ -21,9 +21,9 @@ export default function Page() {
     >
       <p>
         Le site {SITE.url.replace('https://', '')} ne dépose lui-même
-        aucun cookie. Seules les cartes Google Maps intégrées à certaines pages
-        peuvent en utiliser. Cette page explique lesquels et comment les
-        contrôler.
+        aucun cookie. Seules les cartes Google Maps, si vous choisissez de les
+        afficher, peuvent en utiliser. Cette page explique leur fonctionnement
+        et comment les contrôler.
       </p>
 
       <h2>Qu'est-ce qu'un cookie ?</h2>
@@ -44,8 +44,10 @@ export default function Page() {
       <h3>Cartes Google Maps</h3>
       <p>
         Une carte Google Maps est intégrée au pied de page et à certaines pages
-        du site. Elle se charge lorsqu'elle approche de la zone visible de
-        votre écran. Google reçoit alors votre adresse IP et des informations
+        du site. Elle ne se charge que si vous cliquez sur « Afficher la
+        carte » : sans ce clic, rien n'est envoyé à Google. Votre choix n'est
+        pas mémorisé et vous sera redemandé à chaque chargement de page. Si
+        vous affichez la carte, Google reçoit votre adresse IP et des informations
         sur votre navigateur, et peut déposer ou lire ses propres cookies,
         notamment si vous êtes connecté à un compte Google. Nous n'avons pas
         accès à ces informations. Pour en savoir plus, consultez la{' '}

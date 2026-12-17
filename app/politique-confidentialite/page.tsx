@@ -174,7 +174,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Google</strong> : affichage des cartes Google Maps intégrées
-          au site. Leur chargement transmet à Google votre adresse IP et des
+          au site, uniquement si vous cliquez sur « Afficher la carte ». Leur
+          chargement transmet alors à Google votre adresse IP et des
           informations sur votre navigateur, selon ses{' '}
           <a
             href="https://policies.google.com/privacy?hl=fr"

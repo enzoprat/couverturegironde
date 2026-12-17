@@ -6,6 +6,7 @@ import {
   MessageCircle,
   CheckCircle2,
 } from 'lucide-react';
+import { CarteGoogle } from '@/components/ui/CarteGoogle';
 import { Container } from '@/components/ui/Container';
 import { Eyebrow } from '@/components/ui/Eyebrow';
 import { Button } from '@/components/ui/Button';
@@ -17,7 +18,7 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { getPersonLiroySchema, getPlaceSchema } from '@/lib/seo/schemas';
 import { buildMetadata } from '@/lib/seo/metadata';
 import { requirePage } from '@/lib/pages';
-import { NAP, OPENING_HOURS, SITE } from '@/lib/constants';
+import { NAP, OPENING_HOURS, SITE, SOCIAL } from '@/lib/constants';
 
 const PAGE = requirePage('contact');
 
@@ -40,7 +41,6 @@ export default function Page() {
   const mapsQuery = encodeURIComponent(
     `${NAP.streetAddress}, ${NAP.postalCode} ${NAP.addressLocality}`,
   );
-  const mapsEmbed = `https://www.google.com/maps/embed/v1/place?key=&q=${mapsQuery}`;
   const mapsLink = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`;
 
   return (
@@ -141,15 +141,10 @@ export default function Page() {
             {/* Carte Google Maps embed */}
             <div className="lg:sticky lg:top-24 self-start">
               <div className="rounded-[var(--radius-lg)] overflow-hidden border border-[var(--color-border)] bg-[var(--color-creme)]">
-                {/* iframe Maps sans key = mode standard public, fonctionne sans config */}
-                <iframe
+                <CarteGoogle
+                  src={SOCIAL.googleMapsEmbed}
                   title="Atelier Couverture Gironde à Mérignac"
-                  src={`https://maps.google.com/maps?q=${mapsQuery}&output=embed`}
-                  width="100%"
-                  height="420"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="block w-full h-[420px] border-0"
+                  className="h-[420px]"
                 />
                 <div className="p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                   <div>
