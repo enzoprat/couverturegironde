@@ -17,12 +17,13 @@ export default function Page() {
     <LegalPageLayout
       slug={PAGE.slug}
       title="Politique de cookies"
-      updatedAt="2026-05-26"
+      updatedAt="2026-12-17"
     >
       <p>
-        Le site {SITE.url.replace('https://', '')} utilise un nombre minimal de
-        cookies, dans le respect du RGPD et des recommandations de la CNIL.
-        Cette page détaille leur usage et la manière de les contrôler.
+        Le site {SITE.url.replace('https://', '')} ne dépose lui-même
+        aucun cookie. Seules les cartes Google Maps intégrées à certaines pages
+        peuvent en utiliser. Cette page explique lesquels et comment les
+        contrôler.
       </p>
 
       <h2>Qu'est-ce qu'un cookie ?</h2>
@@ -34,35 +35,43 @@ export default function Page() {
       </p>
 
       <h2>Cookies utilisés sur ce site</h2>
-      <h3>Cookies strictement nécessaires</h3>
+      <h3>Cookies déposés par Couverture Gironde</h3>
       <p>
-        Ces cookies sont indispensables au bon fonctionnement du site (sécurité,
-        gestion du formulaire). Ils ne nécessitent pas votre consentement et
-        sont automatiquement déposés.
+        Aucun. Le site n'utilise ni cookie de session, ni cookie publicitaire,
+        ni outil de mesure d'audience, ni pixel de réseau social.
       </p>
-      <ul className="list-disc pl-6 space-y-2">
-        <li>
-          <strong>Cookies de session</strong> : utilisés pour sécuriser les
-          soumissions de formulaire et protéger contre les attaques automatisées.
-        </li>
-      </ul>
 
-      <h3>Cookies de mesure d'audience</h3>
+      <h3>Cartes Google Maps</h3>
       <p>
-        Nous utilisons une solution d'analytics respectueuse de la vie privée
-        (Plausible Analytics) qui ne dépose <strong>aucun cookie</strong>{' '}
-        traceur. Les données collectées sont anonymisées et agrégées, sans
-        possibilité d'identification individuelle.
+        Une carte Google Maps est intégrée au pied de page et à certaines pages
+        du site. Elle se charge lorsqu'elle approche de la zone visible de
+        votre écran. Google reçoit alors votre adresse IP et des informations
+        sur votre navigateur, et peut déposer ou lire ses propres cookies,
+        notamment si vous êtes connecté à un compte Google. Nous n'avons pas
+        accès à ces informations. Pour en savoir plus, consultez la{' '}
+        <a
+          href="https://policies.google.com/technologies/cookies?hl=fr"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          page de Google sur les cookies
+        </a>
+        .
       </p>
+
+      <h3>Publicités Facebook et Instagram</h3>
       <p>
-        Aucun cookie publicitaire, aucun pixel de réseau social, aucun outil de
-        retargeting n'est utilisé sur ce site.
+        Nous diffusons des publicités sur Facebook et Instagram, mais leurs
+        formulaires s'ouvrent directement dans ces applications : aucun traceur
+        de Meta n'est installé sur notre site. Les données que vous nous
+        transmettez par ce biais sont décrites dans notre{' '}
+        <a href="/politique-confidentialite">politique de confidentialité</a>.
       </p>
 
       <h2>Contrôle des cookies</h2>
       <p>
         Vous pouvez à tout moment configurer votre navigateur pour bloquer ou
-        supprimer les cookies. Les principales procédures :
+        supprimer les cookies, y compris ceux de Google. Les principales procédures :
       </p>
       <ul className="list-disc pl-6 space-y-2">
         <li>
@@ -103,8 +112,9 @@ export default function Page() {
         </li>
       </ul>
       <p>
-        Le blocage des cookies strictement nécessaires peut empêcher le bon
-        fonctionnement du formulaire de demande de devis.
+        Le blocage des cookies n'empêche ni de consulter le site, ni d'envoyer
+        une demande de devis. Seules les cartes peuvent ne plus s'afficher
+        correctement.
       </p>
     </LegalPageLayout>
   );

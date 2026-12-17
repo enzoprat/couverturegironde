@@ -225,8 +225,8 @@ export function DevisForm({
         </Button>
         <p className="mt-3 text-[0.8125rem] text-[var(--color-gris-600)]">
           En envoyant ce formulaire, vous acceptez d'être recontacté par
-          Couverture Gironde. Vos données ne sont jamais transmises à des
-          tiers. Voir notre{' '}
+          Couverture Gironde. Vos données ne sont jamais vendues. Voir
+          notre{' '}
           <a
             href="/politique-confidentialite"
             className="underline hover:text-[var(--color-terre-600)]"

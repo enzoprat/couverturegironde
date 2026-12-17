@@ -720,7 +720,7 @@ function CallbackForm({
         />
         <span className="text-[0.8125rem] text-[var(--color-gris-600)] leading-snug">
           J&apos;accepte d&apos;être recontacté au sujet de ma demande. Mes
-          données ne sont jamais transmises à des tiers. Voir la{' '}
+          données ne sont jamais vendues. Voir la{' '}
           <a
             href="/politique-confidentialite"
             className="underline hover:text-[var(--color-terre-600)]"
